@@ -20,7 +20,7 @@
      entries are omitted, so the footer block stays hidden. Fill the real
      profile URLs here and only here. */
   const SITE_SOCIAL_LINKS = {
-    instagram: "",
+    instagram: "https://www.instagram.com/hbotchambertech/",
     facebook: "",
     linkedin: "",
     youtube: "",
