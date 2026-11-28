@@ -11,7 +11,7 @@ const TRANSLATIONS = {
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Kurumsal kullanım için 2-4 kişilik, yüksek basınçlı hiperbarik oksijen odası." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Dört kişilik, geniş iç hacimli küp tasarım hiperbarik oksijen odası." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Hastane sınıfı, altı ve üzeri kişilik büyük kapasiteli hiperbarik oksijen odası." },
-      hbotInfo: { title: "HBOT Nedir? | HBOT Chamber Tech", desc: "Hiperbarik oksijen seansı (HBOT) nedir, nerede kullanılır ve hangi amaçlarla tercih edilir." },
+      hbotInfo: { title: "HBOT Nedir? | HBOT Chamber Tech", desc: "Hiperbarik oksijen terapisi (HBOT) nedir, nerede kullanılır ve hangi amaçlarla tercih edilir." },
       configurator: {
         title: "Konfigüratör | HBOT Chamber Tech", desc: "Kendi HBOT City Tech kabininizi yapılandırın: model, basınç seviyesi ve ek özellikler seçerek anında fiyat tahmini alın." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Hiperbarik oksijen seansı hakkında güncel araştırmalar, haberler ve gelişmeler." },
@@ -430,10 +430,10 @@ const TRANSLATIONS = {
     },
     hbotInfo: {
       header: { eyebrow: "BİLGİ MERKEZİ", title: "HBOT Nedir?", subtitle: "Hiperbarik oksijen seansı hakkında bilmeniz gerekenler." },
-      whatIsHboc: { title: "Hiperbarik Oksijen Odası (HBOC) Nedir?", text: "Hiperbarik oksijen odaları, kişilerin normal atmosfer basıncından daha yüksek basınçta yüksek konsantrasyonlu oksijen solumasını sağlayan, özel olarak tasarlanmış basınçlı kabinlerdir. Bu kabinler hiperbarik oksijen seansı (HBOT) için kullanılır. Wellness serisi tıbbi cihaz olarak sunulmaz ve belirli bir sonuç vaat edilmez." },
+      whatIsHboc: { title: "Hiperbarik Oksijen Odası (HBOC) Nedir?", text: "Hiperbarik oksijen odaları, kişilerin normal atmosfer basıncından daha yüksek basınçta yüksek konsantrasyonlu oksijen solumasını sağlayan, özel olarak tasarlanmış basınçlı kabinlerdir. Bu kabinler hiperbarik oksijen terapisi (HBOT) için kullanılır. Wellness serisi tıbbi cihaz olarak sunulmaz ve belirli bir sonuç vaat edilmez." },
       whyNeeded: { title: "HBOC Ne İçin Kullanılır?", text: "HBOC kabinleri, kullanıcıların %93–95 konsantrasyonda oksijen soluduğu kontrollü ve basınçlı bir ortam sunar. Bu kabinler; sağlık kuruluşlarına, wellness merkezlerine, spor kliniklerine ve bireysel kullanıcılara hizmet verir." },
       whatIsHbot: {
-        title: "Hiperbarik Oksijen Seansı (HBOT) Nedir?",
+        title: "Hiperbarik Oksijen Terapisi (HBOT) Nedir?",
         text1: "Klinik literatürde HBOT, basınçlı bir kabinde yükselen basınç altında oksijen solunan bir seans olarak anlatılır. Bu sayfa o anlatımı özetler. Wellness kabinleri tıbbi cihaz olarak sunulmaz ve belirli bir sonuç vaat etmez.",
         text2: "Kişi kabin içinde nefes alır. Klinik yayınlar hiperbarik oksijen seansını bazı hastane uygulamalarının yanında da tartışır; bu bir ürün vaadi değildir. Seans biçimine göre oturarak veya uzanarak kullanılabilir."
       },
@@ -1128,7 +1128,7 @@ const TRANSLATIONS = {
       duoPlus: { title: "Tokyo Plus | 2–4 Person Hyperbaric Chamber", desc: "A 2–4 person hyperbaric oxygen chamber for clinic, hospital and wellness projects, configurable for 2.0–3.0 ATA operation." },
       quadCube: { title: "Milano | 4-Person Hyperbaric Oxygen Chamber", desc: "A 4-person hyperbaric oxygen chamber with a spacious cube layout, 2.0–6.0 ATA operating range and independent controls." },
       nexus: { title: "Geneva | Multiplace Hyperbaric Chamber for Hospitals", desc: "A hospital-grade, 6+ person multiplace hyperbaric oxygen chamber with 3.0–6.0 ATA configuration and modular expansion readiness." },
-      hbotInfo: { title: "What Is HBOT? | HBOT Chamber Tech", desc: "What a hyperbaric oxygen session (HBOT) is, where it is used, and why people choose it." },
+      hbotInfo: { title: "What Is HBOT? | HBOT Chamber Tech", desc: "What hyperbaric oxygen therapy (HBOT) is, where it is used, and why people choose it." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Recent research, news and developments on hyperbaric oxygen sessions." },
       configurator: {
         title: "Configurator | HBOT Chamber Tech", desc: "Configure your own HBOT City Tech chamber: choose a model, pressure level and add-ons to get an instant price estimate." },
@@ -1547,10 +1547,10 @@ const TRANSLATIONS = {
     },
     hbotInfo: {
       header: { eyebrow: "INFORMATION CENTER", title: "What Is HBOT?", subtitle: "What you need to know about a hyperbaric oxygen session." },
-      whatIsHboc: { title: "What Is a Hyperbaric Oxygen Chamber (HBOC)?", text: "Hyperbaric Oxygen Chambers are specially designed, pressurized cabins that allow individuals to breathe high-concentration oxygen at higher-than-normal atmospheric pressure. These chambers are used for hyperbaric oxygen sessions (HBOT). The Wellness series is not offered as a medical device, and no result is promised." },
+      whatIsHboc: { title: "What Is a Hyperbaric Oxygen Chamber (HBOC)?", text: "Hyperbaric Oxygen Chambers are specially designed, pressurized cabins that allow individuals to breathe high-concentration oxygen at higher-than-normal atmospheric pressure. These chambers are used for hyperbaric oxygen therapy (HBOT). The Wellness series is not offered as a medical device, and no result is promised." },
       whyNeeded: { title: "What Is an HBOC Needed For?", text: "HBOC chambers provide a controlled, pressurized environment where users breathe oxygen at 93–95% concentration. The Wellness series is not offered as a medical device, and no result is promised. These chambers serve medical facilities, wellness centers, sports clinics, and private users worldwide." },
       whatIsHbot: {
-        title: "What Is a Hyperbaric Oxygen Session (HBOT)?",
+        title: "What Is Hyperbaric Oxygen Therapy (HBOT)?",
         text1: "In the clinical literature, HBOT describes a session in which a person breathes oxygen in a chamber above normal atmospheric pressure. This page summarises that description. Wellness chambers are not offered as medical devices, and no result is promised.",
         text2: "A person breathes inside the chamber. Clinical papers also discuss hyperbaric oxygen sessions alongside some hospital uses; that discussion is not a product claim. Depending on the session format, a person may sit or lie down."
       },
@@ -2214,7 +2214,7 @@ const TRANSLATIONS = {
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Гипербарическая камера повышенного давления на 2-4 человека для учреждений." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Четырёхместная гипербарическая кислородная камера с просторным кубическим дизайном." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Гипербарическая камера госпитального класса большой вместимости на 6 и более человек." },
-      hbotInfo: { title: "Что такое ГБО? | HBOT Chamber Tech", desc: "Что такое гипербарическая оксигенация (ГБО), для чего она применяется и при каких состояниях." },
+      hbotInfo: { title: "Что такое ГБО? | HBOT Chamber Tech", desc: "Что такое гипербарическая оксигенотерапия (ГБО), для чего она применяется и при каких состояниях." },
       blog: { title: "Блог | HBOT Chamber Tech", desc: "Актуальные исследования, новости и разработки в области гипербарической оксигенации." },
       configurator: {
         title: "Конфигуратор | HBOT Chamber Tech", desc: "Настройте собственную камеру HBOT City Tech: выберите модель, уровень давления и опции, чтобы мгновенно получить оценку стоимости." },
@@ -2633,10 +2633,10 @@ const TRANSLATIONS = {
     },
     hbotInfo: {
       header: { eyebrow: "ИНФОРМАЦИОННЫЙ ЦЕНТР", title: "Что такое ГБО?", subtitle: "Что нужно знать о гипербарической оксигенации." },
-      whatIsHboc: { title: "Что такое гипербарическая кислородная камера (ГБК)?", text: "Гипербарические кислородные камеры — это специально спроектированные герметичные кабины, позволяющие людям дышать кислородом высокой концентрации при давлении выше нормального атмосферного. Эти камеры используются для сеансов гипербарической оксигенации (ГБО). Серия Wellness не предлагается как медицинское изделие, и никакой результат не обещается." },
+      whatIsHboc: { title: "Что такое гипербарическая кислородная камера (ГБК)?", text: "Гипербарические кислородные камеры — это специально спроектированные герметичные кабины, позволяющие людям дышать кислородом высокой концентрации при давлении выше нормального атмосферного. Эти камеры используются для гипербарической оксигенотерапии (ГБО). Серия Wellness не предлагается как медицинское изделие, и никакой результат не обещается." },
       whyNeeded: { title: "Для чего нужна ГБК?", text: "Камеры ГБК создают контролируемую среду под давлением, в которой пользователи дышат кислородом концентрации 93–95%, Серия Wellness не предлагается как медицинское изделие, и никакой результат не обещается. Эти камеры используются в медицинских учреждениях, wellness-центрах, спортивных клиниках и частными пользователями по всему миру." },
       whatIsHbot: {
-        title: "Что такое гипербарическая оксигенация (ГБО)?",
+        title: "Что такое гипербарическая оксигенотерапия (ГБО)?",
         text1: "В клинической литературе ГБО описывают как сеанс, в котором человек дышит кислородом в камере при давлении выше обычного атмосферного. Эта страница кратко пересказывает это описание. Камеры серии Wellness не предлагаются как медицинские изделия, и никакой результат не обещается.",
         text2: "Человек дышит внутри камеры. Клинические публикации также обсуждают сеанс гипербарического кислорода рядом с некоторыми больничными применениями; это не заявление о продукте. В зависимости от формата сеанса можно сидеть или лежать."
       },
@@ -3300,7 +3300,7 @@ const TRANSLATIONS = {
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "غرفة أكسجين عالي الضغط لـ 2-4 أشخاص للاستخدام المؤسسي." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "غرفة أكسجين عالي الضغط لأربعة أشخاص بتصميم مكعّب واسع الداخل." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "غرفة أكسجين عالي الضغط بمستوى المستشفيات وسعة كبيرة لستة أشخاص أو أكثر." },
-      hbotInfo: { title: "ما هي جلسات الأكسجين عالي الضغط؟ | HBOT Chamber Tech", desc: "ما هي جلسات الأكسجين عالي الضغط (HBOT)، ولماذا تُستخدم، وفي أي الحالات تُطبّق." },
+      hbotInfo: { title: "ما هي جلسات الأكسجين عالي الضغط؟ | HBOT Chamber Tech", desc: "ما هو العلاج بالأكسجين عالي الضغط (HBOT)، ولماذا يُستخدم، وفي أي الحالات يُطبَّق." },
       blog: { title: "المدونة | HBOT Chamber Tech", desc: "أحدث الأبحاث والأخبار والتطورات في مجال جلسات الأكسجين عالي الضغط." },
       configurator: {
         title: "أداة التكوين | HBOT Chamber Tech", desc: "صمّم غرفة HBOT City Tech الخاصة بك: اختر الموديل ومستوى الضغط والإضافات للحصول على تقدير فوري للسعر." },
@@ -3708,10 +3708,10 @@ const TRANSLATIONS = {
     },
     hbotInfo: {
       header: { eyebrow: "مركز المعلومات", title: "ما هي جلسات الأكسجين عالي الضغط؟", subtitle: "ما تحتاج إلى معرفته عن جلسات الأكسجين عالي الضغط." },
-      whatIsHboc: { title: "ما هي غرفة الأكسجين عالي الضغط (HBOC)؟", text: "غرف الأكسجين عالي الضغط هي كبائن مضغوطة مصممة خصيصاً تتيح للأفراد استنشاق أكسجين عالي التركيز بضغط أعلى من الضغط الجوي الطبيعي. تُستخدم هذه الغرف لجلسات الأكسجين عالي الضغط (HBOT). سلسلة العافية لا تُقدَّم كجهاز طبي، ولا يُوعد بأي نتيجة." },
+      whatIsHboc: { title: "ما هي غرفة الأكسجين عالي الضغط (HBOC)؟", text: "غرف الأكسجين عالي الضغط هي كبائن مضغوطة مصممة خصيصاً تتيح للأفراد استنشاق أكسجين عالي التركيز بضغط أعلى من الضغط الجوي الطبيعي. تُستخدم هذه الغرف للعلاج بالأكسجين عالي الضغط (HBOT). سلسلة العافية لا تُقدَّم كجهاز طبي، ولا يُوعد بأي نتيجة." },
       whyNeeded: { title: "لماذا تُستخدم غرفة HBOC؟", text: "توفر غرف HBOC بيئة مضغوطة ومتحكم بها يستنشق فيها المستخدمون أكسجيناً بتركيز 93–95%، سلسلة العافية لا تُقدَّم كجهاز طبي، ولا يُوعد بأي نتيجة. تخدم هذه الغرف المرافق الطبية ومراكز العافية والعيادات الرياضية والمستخدمين الأفراد حول العالم." },
       whatIsHbot: {
-        title: "ما هي جلسات الأكسجين عالي الضغط (HBOT)؟",
+        title: "ما هو العلاج بالأكسجين عالي الضغط (HBOT)؟",
         text1: "في الأدبيات السريرية تُوصف HBOT بأنها جلسة يتنفس فيها الشخص الأكسجين داخل غرفة بضغط أعلى من الضغط الجوي المعتاد. تلخّص هذه الصفحة ذلك الوصف. غرف سلسلة العافية لا تُقدَّم كأجهزة طبية، ولا يُوعد بأي نتيجة.",
         text2: "يتنفس الشخص داخل الغرفة. تناقش المنشورات السريرية أيضاً جلسات الأكسجين عالي الضغط إلى جانب بعض الاستخدامات في المستشفى؛ وهذا ليس ادعاءً للمنتج. وبحسب شكل الجلسة يمكن الجلوس أو الاستلقاء."
       },
@@ -4040,7 +4040,7 @@ const TRANSLATIONS = {
           icon: "wound",
           title: "دور الأكسجين عالي الضغط في رعاية الجروح المزمنة يتعزز",
           paragraphs: [
-            "تُظهر المراجعات الحديثة في مجال الجراحة ورعاية الجروح المزمنة أن جلسات الأكسجين عالي الضغط (HBOT) تدعم عملية التعافي من خلال زيادة أكسجة الأنسجة. ويُشار إلى أنه في حالات جروح القدم السكرية والقرح الوريدية في الساق والحروق وتلف الأنسجة الناتج عن الإشعاع، تُحسّن جلسات الأكسجين عالي الضغط معدلات التئام الجروح وتقلل من خطر العدوى.",
+            "تُظهر المراجعات الحديثة في مجال الجراحة ورعاية الجروح المزمنة أن العلاج بالأكسجين عالي الضغط (HBOT) يدعم عملية التعافي من خلال زيادة أكسجة الأنسجة. ويُشار إلى أنه في حالات جروح القدم السكرية والقرح الوريدية في الساق والحروق وتلف الأنسجة الناتج عن الإشعاع، تُحسّن جلسات الأكسجين عالي الضغط معدلات التئام الجروح وتقلل من خطر العدوى.",
             "تذكر أوراق الجراحة والجروح المزمنة جلسات الأكسجين عالي الضغط إلى جانب النقاش حول أكسجة الأنسجة. هذه الصفحة إشارة قصيرة إلى تلك الأدبيات. لا تعد HBOT Chamber Tech بأي نتيجة عن انغلاق الجرح أو خطر العدوى."
           ],
           source_name: "PMC – مراجعة حول رعاية الجروح الجراحية (PMC13109970)",
@@ -4292,7 +4292,7 @@ const TRANSLATIONS = {
             items: [
               { q: "ما هي الأمراض التي يُستخدم لها النظام الانضغاطي؟", a: "قد تختلف الاستخدامات الطبية المقبولة للأكسجين الانضغاطي حسب البلد والجهة التنظيمية وتصنيف الجهاز والبروتوكول السريري.\n\nيجب أن تُجرى التطبيقات ذات الغرض الطبي فقط باستخدام أجهزة مصنَّفة بشكل مناسب، وفي مؤسسات صحية مرخَّصة، تحت إشراف كادر صحي مدرَّب، مع تقييم طبيب وبروتوكول مناسب.\n\nالمعلومات الموجودة على موقعنا الإلكتروني لا تشكّل نصيحة شخصية لتشخيص أي مرض أو تدبيره طبياً." },
               { q: "هل تعالج أجهزة HBOT City Tech أي مرض؟", a: "يعتمد الغرض من استخدام الجهاز والادعاءات الصحية التي يمكن الإدلاء بها بشأنه على التصنيف الرسمي للمنتج والوثائق التي يحملها.\n\nتُقدَّم البيانات بشأن أنظمة HBOT City Tech فقط ضمن نطاق الغرض من الاستخدام المحدد في المستندات الفنية وتقييم المطابقة. لا تُقدَّم نتيجة مضمونة لأي مرض." },
-              { q: "هل الأنظمة منخفضة الضغط هي نفسها الجلسات السريرية بالأكسجين الانضغاطي (HBOT)؟", a: "لا. ليست كل تطبيقات الأكسجين المضغوط من نفس الفئة الفنية أو السريرية. يمكن للعوامل التالية أن تغيّر طبيعة التطبيق:", list: ["ضغط التشغيل", "تركيز الأكسجين المستنشَق", "طريقة توصيل الأكسجين", "مدة الجلسة", "شهادة الجهاز", "الغرض من الاستخدام", "بيئة التطبيق", "إشراف الكادر الصحي"], aAfter: "تعتمد إمكانية تعريف نظام ما بأنه \"جهاز طبي للأكسجين الانضغاطي\" على لوائح السوق المعنية والغرض الموثّق لاستخدام المنتج." },
+              { q: "هل الأنظمة منخفضة الضغط هي نفسها العلاج السريري بالأكسجين الانضغاطي (HBOT)؟", a: "لا. ليست كل تطبيقات الأكسجين المضغوط من نفس الفئة الفنية أو السريرية. يمكن للعوامل التالية أن تغيّر طبيعة التطبيق:", list: ["ضغط التشغيل", "تركيز الأكسجين المستنشَق", "طريقة توصيل الأكسجين", "مدة الجلسة", "شهادة الجهاز", "الغرض من الاستخدام", "بيئة التطبيق", "إشراف الكادر الصحي"], aAfter: "تعتمد إمكانية تعريف نظام ما بأنه \"جهاز طبي للأكسجين الانضغاطي\" على لوائح السوق المعنية والغرض الموثّق لاستخدام المنتج." },
               { q: "هل النتائج مضمونة؟", a: "قد تختلف استجابة المستخدمين من شخص لآخر. لا يمكن ضمان نتائج صحية أو تعافٍ أو أداء أو ما شابه.\n\nيجب عدم اتخاذ قرارات الاستخدام بناءً فقط على المعلومات الترويجية العامة أو آراء المستخدمين." }
             ]
           },
@@ -4374,7 +4374,7 @@ const TRANSLATIONS = {
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Una cámara hiperbárica de alta presión para 2-4 personas, para uso institucional." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Una cámara hiperbárica de oxígeno espaciosa para cuatro personas, de diseño cúbico." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Una cámara hiperbárica de oxígeno de nivel hospitalario y gran capacidad para seis o más personas." },
-      hbotInfo: { title: "¿Qué es la HBOT? | HBOT Chamber Tech", desc: "Qué son las sesiones de oxígeno hiperbárico (HBOT), para qué se utilizan y en qué afecciones se aplican." },
+      hbotInfo: { title: "¿Qué es la HBOT? | HBOT Chamber Tech", desc: "Qué es la oxigenoterapia hiperbárica (HBOT), para qué se utiliza y en qué afecciones se aplica." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Investigaciones, noticias y novedades recientes sobre las sesiones de oxígeno hiperbárico." },
       configurator: {
         title: "Configurador | HBOT Chamber Tech", desc: "Configura tu propia cámara HBOT City Tech: elige un modelo, nivel de presión y complementos para obtener una estimación de precio instantánea." },
@@ -4793,10 +4793,10 @@ const TRANSLATIONS = {
     },
     hbotInfo: {
       header: { eyebrow: "CENTRO DE INFORMACIÓN", title: "¿Qué es la HBOT?", subtitle: "Lo que necesitas saber sobre las sesiones de oxígeno hiperbárico." },
-      whatIsHboc: { title: "¿Qué es una Cámara Hiperbárica de Oxígeno (HBOC)?", text: "Las Cámaras Hiperbáricas de Oxígeno son cabinas presurizadas especialmente diseñadas que permiten a las personas respirar oxígeno de alta concentración a una presión atmosférica superior a la normal. Estas cabinas se utilizan para una sesión de oxígeno hiperbárico (HBOT). La serie Wellness no se ofrece como producto sanitario y no se promete ningún resultado." },
+      whatIsHboc: { title: "¿Qué es una Cámara Hiperbárica de Oxígeno (HBOC)?", text: "Las Cámaras Hiperbáricas de Oxígeno son cabinas presurizadas especialmente diseñadas que permiten a las personas respirar oxígeno de alta concentración a una presión atmosférica superior a la normal. Estas cabinas se utilizan para la oxigenoterapia hiperbárica (HBOT). La serie Wellness no se ofrece como producto sanitario y no se promete ningún resultado." },
       whyNeeded: { title: "¿Para qué se Necesita una HBOC?", text: "Las cámaras HBOC ofrecen un entorno controlado y presurizado en el que los usuarios respiran oxígeno con una concentración del 93–95%, La serie Wellness no se ofrece como producto sanitario y no se promete ningún resultado. Estas cámaras dan servicio a centros médicos, centros de bienestar, clínicas deportivas y usuarios particulares en todo el mundo." },
       whatIsHbot: {
-        title: "¿Qué son las Sesiones de Oxígeno Hiperbárico (HBOT)?",
+        title: "¿Qué es la Oxigenoterapia Hiperbárica (HBOT)?",
         text1: "En la literatura clínica, HBOT describe una sesión en la que una persona respira oxígeno en una cabina por encima de la presión atmosférica habitual. Esta página resume esa descripción. Las cabinas de la serie Wellness no se ofrecen como productos sanitarios y no se promete ningún resultado.",
         text2: "La persona respira dentro de la cabina. Las publicaciones clínicas también hablan de las sesiones de oxígeno hiperbárico junto a algunos usos hospitalarios; eso no es una afirmación del producto. Según el formato de la sesión, se puede estar sentado o tumbado."
       },
@@ -5459,7 +5459,7 @@ const TRANSLATIONS = {
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Uma câmara hiperbárica de alta pressão para 2-4 pessoas, para uso institucional." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Uma câmara de oxigênio hiperbárico espaçosa em design cubo para quatro pessoas." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Uma câmara de oxigênio hiperbárico de grande capacidade e nível hospitalar para seis ou mais pessoas." },
-      hbotInfo: { title: "O Que É a OHB? | HBOT Chamber Tech", desc: "O que são as sessões de oxigénio hiperbárico (OHB), para que servem e em quais condições são aplicadas." },
+      hbotInfo: { title: "O Que É a OHB? | HBOT Chamber Tech", desc: "O que é a oxigenoterapia hiperbárica (OHB), para que serve e em quais condições é aplicada." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Pesquisas, notícias e novidades recentes sobre as sessões de oxigénio hiperbárico." },
       configurator: {
         title: "Configurador | HBOT Chamber Tech", desc: "Configure sua própria câmara HBOT City Tech: escolha um modelo, nível de pressão e opcionais para obter uma estimativa de preço instantânea." },
@@ -5878,10 +5878,10 @@ const TRANSLATIONS = {
     },
     hbotInfo: {
       header: { eyebrow: "CENTRAL DE INFORMAÇÕES", title: "O Que É a OHB?", subtitle: "O que você precisa saber sobre as sessões de oxigénio hiperbárico." },
-      whatIsHboc: { title: "O Que É Uma Câmara de Oxigênio Hiperbárico (COH)?", text: "As Câmaras de Oxigênio Hiperbárico são cabines pressurizadas, especialmente projetadas, que permitem que as pessoas respirem oxigénio de alta concentração sob pressão atmosférica mais alta que a normal. Estas cabines são usadas para uma sessão de oxigénio hiperbárico (OHB). A série Wellness não é apresentada como dispositivo médico e nenhum resultado é prometido." },
+      whatIsHboc: { title: "O Que É Uma Câmara de Oxigênio Hiperbárico (COH)?", text: "As Câmaras de Oxigênio Hiperbárico são cabines pressurizadas, especialmente projetadas, que permitem que as pessoas respirem oxigénio de alta concentração sob pressão atmosférica mais alta que a normal. Estas cabines são usadas para a oxigenoterapia hiperbárica (OHB). A série Wellness não é apresentada como dispositivo médico e nenhum resultado é prometido." },
       whyNeeded: { title: "Para Que Serve uma COH?", text: "As câmaras COH oferecem um ambiente controlado e pressurizado onde os utilizadores respiram oxigénio com concentração de 93–95%, A série Wellness não é apresentada como dispositivo médico e nenhum resultado é prometido. Essas câmaras atendem instituições médicas, centros de bem-estar, clínicas esportivas e usuários particulares em todo o mundo." },
       whatIsHbot: {
-        title: "O Que São as Sessões de Oxigénio Hiperbárico (OHB)?",
+        title: "O Que É a Oxigenoterapia Hiperbárica (OHB)?",
         text1: "Na literatura clínica, a OHB descreve uma sessão em que uma pessoa respira oxigénio numa cabine acima da pressão atmosférica habitual. Esta página resume essa descrição. As cabines da série Wellness não são apresentadas como dispositivos médicos e nenhum resultado é prometido.",
         text2: "A pessoa respira dentro da cabine. As publicações clínicas também falam da sessão de oxigénio hiperbárico ao lado de alguns usos hospitalares; isso não é uma afirmação do produto. Conforme o formato da sessão, pode sentar-se ou deitar-se."
       },
@@ -6210,7 +6210,7 @@ const TRANSLATIONS = {
           icon: "wound",
           title: "O Papel do Oxigênio Hiperbárico em Feridas Crônicas Continua Crescendo",
           paragraphs: [
-            "Revisões recentes na área de cuidados cirúrgicos e de feridas crônicas mostram que as sessões de oxigénio hiperbárico (OHB) apoiam o processo de recuperação ao aumentar a oxigenação dos tecidos. Em feridas de pé diabético, úlceras venosas de perna, queimaduras e danos teciduais induzidos por radiação, a OHB tem sido relatada como capaz de melhorar as taxas de fechamento de feridas e reduzir o risco de infecção.",
+            "Revisões recentes na área de cuidados cirúrgicos e de feridas crônicas mostram que a oxigenoterapia hiperbárica (OHB) apoia o processo de recuperação ao aumentar a oxigenação dos tecidos. Em feridas de pé diabético, úlceras venosas de perna, queimaduras e danos teciduais induzidos por radiação, a OHB tem sido relatada como capaz de melhorar as taxas de fechamento de feridas e reduzir o risco de infecção.",
             "Um estudo publicado em 2025 constatou que a OHB combinada com os cuidados de feridas por pressão negativa (TFPN) aumentou significativamente a velocidade de recuperação em comparação com a TFPN isolada. Em cirurgia reconstrutiva, a OHB é relatada como um apoio à sobrevivência de tecidos e enxertos, além de promover a formação de novos vasos sanguíneos."
           ],
           source_name: "PMC – Revisão sobre o cuidado de feridas cirúrgicas (PMC13109970)",
@@ -6544,7 +6544,7 @@ const TRANSLATIONS = {
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Eine druckstarke Kammer für 2-4 Personen für den institutionellen Einsatz." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Eine geräumige hyperbare Sauerstoffkammer im Cube-Design für vier Personen." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Eine hyperbare Sauerstoffkammer in Krankenhausqualität mit großer Kapazität für sechs oder mehr Personen." },
-      hbotInfo: { title: "Was ist HBOT? | HBOT Chamber Tech", desc: "Was ist die hyperbare Sauerstoffanwendung (HBOT), wofür wird sie eingesetzt und bei welchen Indikationen kommt sie zur Anwendung." },
+      hbotInfo: { title: "Was ist HBOT? | HBOT Chamber Tech", desc: "Was ist die hyperbare Sauerstofftherapie (HBOT), wofür wird sie eingesetzt und bei welchen Indikationen kommt sie zur Anwendung." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Aktuelle Forschung, Neuigkeiten und Entwicklungen rund um die hyperbare Sauerstoffanwendung." },
       configurator: {
         title: "Konfigurator | HBOT Chamber Tech", desc: "Konfigurieren Sie Ihre eigene HBOT City Tech-Kammer: Wählen Sie Modell, Druckstufe und Zusatzausstattung für eine sofortige Preisschätzung." },
@@ -6963,10 +6963,10 @@ const TRANSLATIONS = {
     },
     hbotInfo: {
       header: { eyebrow: "INFORMATIONSZENTRUM", title: "Was ist HBOT?", subtitle: "Was Sie über die hyperbare Sauerstoffanwendung wissen sollten." },
-      whatIsHboc: { title: "Was ist eine hyperbare Sauerstoffkammer (HBOC)?", text: "Hyperbare Sauerstoffkammern sind speziell konzipierte, druckbeaufschlagte Kabinen, in denen Personen hochkonzentrierten Sauerstoff bei höherem als normalem atmosphärischem Druck einatmen können. Diese Kammern werden für eine hyperbare Sauerstoffanwendung (HBOT) genutzt. Die Wellness-Serie wird nicht als Medizinprodukt angeboten, und es wird kein Ergebnis versprochen." },
+      whatIsHboc: { title: "Was ist eine hyperbare Sauerstoffkammer (HBOC)?", text: "Hyperbare Sauerstoffkammern sind speziell konzipierte, druckbeaufschlagte Kabinen, in denen Personen hochkonzentrierten Sauerstoff bei höherem als normalem atmosphärischem Druck einatmen können. Diese Kammern werden für die hyperbare Sauerstofftherapie (HBOT) genutzt. Die Wellness-Serie wird nicht als Medizinprodukt angeboten, und es wird kein Ergebnis versprochen." },
       whyNeeded: { title: "Wofür wird eine HBOC benötigt?", text: "HBOC-Kammern bieten eine kontrollierte, druckbeaufschlagte Umgebung, in der Nutzer Sauerstoff mit 93–95 % Konzentration einatmen, Die Wellness-Serie wird nicht als Medizinprodukt angeboten, und es wird kein Ergebnis versprochen. Diese Kammern kommen weltweit in medizinischen Einrichtungen, Wellnesszentren, Sportkliniken und bei privaten Nutzern zum Einsatz." },
       whatIsHbot: {
-        title: "Was ist die hyperbare Sauerstoffanwendung (HBOT)?",
+        title: "Was ist die hyperbare Sauerstofftherapie (HBOT)?",
         text1: "In der klinischen Literatur beschreibt HBOT eine Sitzung, in der eine Person in einer Kammer oberhalb des normalen Luftdrucks Sauerstoff atmet. Diese Seite fasst diese Beschreibung zusammen. Wellness-Kammern werden nicht als Medizinprodukte angeboten, und es wird kein Ergebnis versprochen.",
         text2: "Eine Person atmet in der Kammer. Klinische Veröffentlichungen besprechen die hyperbare Sauerstoffanwendung auch neben einigen Krankenhausanwendungen; das ist keine Produktaussage. Je nach Sitzungsform kann man sitzen oder liegen."
       },
@@ -7295,7 +7295,7 @@ const TRANSLATIONS = {
           icon: "wound",
           title: "Die Rolle von hyperbarem Sauerstoff bei chronischen Wunden wächst weiter",
           paragraphs: [
-            "Aktuelle Übersichtsarbeiten aus der Chirurgie und der Versorgung chronischer Wunden zeigen, dass die hyperbare Sauerstoffanwendung (HBOT) den Erholungsverlauf unterstützt, indem sie die Gewebesauerstoffversorgung erhöht. Bei diabetischen Fußwunden, venösen Beinulzera, Verbrennungen und strahlenbedingten Gewebeschäden wurde berichtet, dass HBOT die Wundverschlussraten verbessert und das Infektionsrisiko senkt.",
+            "Aktuelle Übersichtsarbeiten aus der Chirurgie und der Versorgung chronischer Wunden zeigen, dass die hyperbare Sauerstofftherapie (HBOT) den Erholungsverlauf unterstützt, indem sie die Gewebesauerstoffversorgung erhöht. Bei diabetischen Fußwunden, venösen Beinulzera, Verbrennungen und strahlenbedingten Gewebeschäden wurde berichtet, dass HBOT die Wundverschlussraten verbessert und das Infektionsrisiko senkt.",
             "Arbeiten zu Chirurgie und chronischen Wunden erwähnen Sitzungen mit hyperbarem Sauerstoff neben der Diskussion über die Sauerstoffversorgung des Gewebes. Diese Seite verweist nur kurz darauf. HBOT Chamber Tech verspricht nichts zum Wundverschluss oder zum Infektionsrisiko."
           ],
           source_name: "PMC – Übersichtsarbeit zur chirurgischen Wundversorgung (PMC13109970)",
