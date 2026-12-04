@@ -1,7 +1,43 @@
 /* Google etiketleri (GA4 + Ads) başlatma — CSP script-src 'self' uyumu için
-   satır-içi yerine harici dosya (satır-içi script CSP'de yasak ve bloklanıyordu). */
+   satır-içi yerine harici dosya (satır-içi script CSP'de yasak ve bloklanıyordu).
+
+   ÖNEMLİ: Consent Mode v2 varsayılanı "denied". Ziyaretçi çerez bandından
+   onay verene kadar GA4 ve Ads hiçbir çerez yazmaz, kimlik verisi göndermez.
+   Onay durumu localStorage'da tutulur; main.js içindeki çerez bandı
+   (initCookieConsent) bu anahtarı yazar ve gtag'e "update" gönderir. */
+
 window.dataLayer = window.dataLayer || [];
 function gtag() { dataLayer.push(arguments); }
+
+window.HBOT_CONSENT_KEY = "hbot_cookie_consent_v1";
+
+(function () {
+  var stored = null;
+  try { stored = localStorage.getItem(window.HBOT_CONSENT_KEY); } catch (e) { stored = null; }
+  window.HBOT_CONSENT_STATE = stored === "granted" || stored === "denied" ? stored : null;
+
+  /* Varsayılan: zorunlu olmayan her şey reddedilmiş. */
+  gtag("consent", "default", {
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    analytics_storage: "denied",
+    functionality_storage: "granted",
+    security_storage: "granted",
+    wait_for_update: 500
+  });
+
+  /* Daha önce onay verilmişse hemen yükselt (sayfa yüklenirken, banner beklemeden). */
+  if (window.HBOT_CONSENT_STATE === "granted") {
+    gtag("consent", "update", {
+      ad_storage: "granted",
+      ad_user_data: "granted",
+      ad_personalization: "granted",
+      analytics_storage: "granted"
+    });
+  }
+})();
+
 gtag("js", new Date());
 gtag("config", "G-C4BP4KX9FC");
 gtag("config", "G-KZ5Y39XS2F");

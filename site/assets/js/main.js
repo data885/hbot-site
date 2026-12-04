@@ -4013,8 +4013,119 @@
   }
 
   /* ---------------- Microsoft Clarity (davranış analizi / ısı haritası) ---------------- */
+
+  /* ---------------- Çerez onayı (Consent Mode v2) ----------------
+     Analitik (GA4, Clarity) ve reklam (Google Ads) çerezleri yalnızca
+     ziyaretçi onay verdikten sonra çalışır. Varsayılan reddi
+     gtag-init.js kurar; burada bandı gösterip kararı kaydediyoruz. */
+  const CONSENT_KEY = window.HBOT_CONSENT_KEY || "hbot_cookie_consent_v1";
+
+  const CONSENT_I18N = {
+    tr: { text: "Bu sitede analitik ve reklam çerezleri kullanıyoruz. Bunlar yalnızca sizin onayınızla çalışır.",
+          accept: "Kabul et", reject: "Reddet", more: "Gizlilik Politikası", aria: "Çerez tercihleri" },
+    en: { text: "We use analytics and advertising cookies on this site. They run only with your consent.",
+          accept: "Accept", reject: "Reject", more: "Privacy Policy", aria: "Cookie preferences" },
+    ru: { text: "Мы используем аналитические и рекламные файлы cookie. Они работают только с вашего согласия.",
+          accept: "Принять", reject: "Отклонить", more: "Политика конфиденциальности", aria: "Настройки файлов cookie" },
+    ar: { text: "نستخدم ملفات تعريف الارتباط الخاصة بالتحليلات والإعلانات. ولا تعمل إلا بموافقتك.",
+          accept: "قبول", reject: "رفض", more: "سياسة الخصوصية", aria: "تفضيلات ملفات تعريف الارتباط" },
+    de: { text: "Wir verwenden Analyse- und Werbe-Cookies. Sie werden nur mit Ihrer Einwilligung aktiviert.",
+          accept: "Akzeptieren", reject: "Ablehnen", more: "Datenschutzerklärung", aria: "Cookie-Einstellungen" },
+    es: { text: "Utilizamos cookies analíticas y publicitarias. Solo se activan con su consentimiento.",
+          accept: "Aceptar", reject: "Rechazar", more: "Política de Privacidad", aria: "Preferencias de cookies" },
+    pt: { text: "Utilizamos cookies analíticos e publicitários. Só são ativados com o seu consentimento.",
+          accept: "Aceitar", reject: "Recusar", more: "Política de Privacidade", aria: "Preferências de cookies" }
+  };
+
+  function readConsent() {
+    try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
+  }
+  function hasAnalyticsConsent() { return readConsent() === "granted"; }
+
+  function applyConsent(granted) {
+    const value = granted ? "granted" : "denied";
+    try { localStorage.setItem(CONSENT_KEY, value); } catch (e) { /* private mode: oturumluk kalır */ }
+    window.HBOT_CONSENT_STATE = value;
+    if (typeof gtag === "function") {
+      gtag("consent", "update", {
+        ad_storage: value,
+        ad_user_data: value,
+        ad_personalization: value,
+        analytics_storage: value
+      });
+    }
+    if (granted) initClarity();
+  }
+
+  function closeConsentBanner() {
+    const el = document.getElementById("cookie-consent");
+    if (el) el.remove();
+  }
+
+  /* Bandın kendi dil çözücüsü: Selin'in getAssistantLocale'i yalnızca TR/EN
+     sözlüğüne sahip olduğu için diğer dillerde EN'e düşüyordu. Çerez metni
+     7 dilde de mevcut, dolayısıyla dili doğrudan yoldan/lang'den okuyoruz. */
+  function getConsentLocale() {
+    const m = /^\/(en|ru|ar|de|es|pt)\//.exec(window.location.pathname);
+    if (m) return m[1];
+    const lang = (document.documentElement.lang || "tr").toLowerCase().slice(0, 2);
+    return CONSENT_I18N[lang] ? lang : "tr";
+  }
+
+  function renderConsentBanner() {
+    if (document.getElementById("cookie-consent")) return;
+    const code = getConsentLocale();
+    const t = CONSENT_I18N[code] || CONSENT_I18N.tr;
+
+    const bar = document.createElement("div");
+    bar.id = "cookie-consent";
+    bar.className = "cookie-consent";
+    bar.setAttribute("role", "dialog");
+    bar.setAttribute("aria-live", "polite");
+    bar.setAttribute("aria-label", t.aria);
+
+    const msg = document.createElement("p");
+    msg.className = "cookie-consent-text";
+    msg.textContent = t.text + " ";
+    const link = document.createElement("a");
+    link.href = "/gizlilik-politikasi.html";
+    link.textContent = t.more;
+    msg.appendChild(link);
+
+    const actions = document.createElement("div");
+    actions.className = "cookie-consent-actions";
+    const reject = document.createElement("button");
+    reject.type = "button";
+    reject.className = "btn btn-outline cookie-consent-btn";
+    reject.textContent = t.reject;
+    const accept = document.createElement("button");
+    accept.type = "button";
+    accept.className = "btn btn-primary cookie-consent-btn";
+    accept.textContent = t.accept;
+    reject.addEventListener("click", function () { applyConsent(false); closeConsentBanner(); });
+    accept.addEventListener("click", function () { applyConsent(true); closeConsentBanner(); });
+    actions.appendChild(reject);
+    actions.appendChild(accept);
+
+    bar.appendChild(msg);
+    bar.appendChild(actions);
+    document.body.appendChild(bar);
+  }
+
+  /* Ziyaretçinin fikrini değiştirebilmesi için:
+     herhangi bir sayfada #cerez-ayarlari bağlantısı bandı yeniden açar. */
+  function initCookieConsent() {
+    if (window.location.hash === "#cerez-ayarlari") renderConsentBanner();
+    else if (!readConsent()) renderConsentBanner();
+    window.addEventListener("hashchange", function () {
+      if (window.location.hash === "#cerez-ayarlari") renderConsentBanner();
+    });
+  }
+
   const CLARITY_PROJECT_ID = "yamafw1sq8";
   function initClarity() {
+    /* Clarity oturum kaydi + isi haritasi topluyor: analitik onayi sart. */
+    if (!hasAnalyticsConsent()) return;
     if (isLikelyBot() || document.getElementById("ms-clarity-script")) return;
     (function (c, l, a, r, i, t, y) {
       c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
@@ -4464,6 +4575,7 @@
     initSocialLinks();
     initLangSuggestion();
     initProductAssistant();
+    initCookieConsent();
     initClarity();
     initVideoFullscreen();
     finishConfigHandoff();
