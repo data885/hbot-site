@@ -87,10 +87,11 @@ const TRANSLATIONS = {
         { value: "7/24", label: "Uzaktan İzleme" },
         { value: "2007", label: "Ekibin Mühendislik Deneyimi" }
       ],
+      brand_film: { eyebrow: "ÜRÜN FİLMİ", title: "Kabinleri Yakından Görün", text: "Modellerimizi kısa bir ürün filminde izleyin." },
       tech_teaser: {
         eyebrow: "TEKNOLOJİ PLATFORMU",
         title: "Kabin İçinde Akıllı Bir Ekosistem",
-        text: "HBOT City Tech Serisi; CityConnect™, CityOS™, CityAI™, CitySync™ ve CityGuard™ bileşenlerini tek bir bağlantılı ürün mimarisinde bir araya getirir.",
+        text: "Uygun konfigürasyonlarda basınç, oksijen, sıcaklık ve nem verilerini uzaktan izlemeye ve servis planlamasına taşır.",
         cta: "Teknolojiyi Keşfedin"
       },
       models_teaser: {
@@ -206,12 +207,12 @@ const TRANSLATIONS = {
     },
     technology: {
       header: { eyebrow: "TEKNOLOJİ PLATFORMU", title: "HBOT City Tech Teknoloji Ekosistemi", subtitle: "Sıradan bir kontrol paneli değil — sürekli gelişen, bağlı ve akıllı bir sistem." },
-      intro: "Tüm HBOT City Tech modelleri; CityConnect™, CityOS™, CityAI™, CitySync™ ve CityGuard™ teknolojilerini standart olarak içerir. Bu beş platform birlikte çalışarak kabini basit bir cihazdan akıllı, bağlı ve öngörücü bir sisteme dönüştürür.",
+      intro: "HBOT City Tech modelleri CityConnect™, CityOS™, CityAI™, CitySync™ ve CityGuard™ bileşenleri üzerine kurulur. Hangi bileşenin hangi modelde ve hangi kapsamda yer aldığı teklif ve teknik dosyada açıkça belirtilir.",
       pillars: {
         connect: {
           title: "CityConnect™",
-          subtitle: "Sürekli Bağlantı, Kesintisiz Güvenlik",
-          desc: "HBOT City Tech Serisi; CityConnect™, CityOS™, CityAI™, CitySync™ ve CityGuard™ bileşenlerini tek bir bağlantılı ürün mimarisinde bir araya getirir.",
+          subtitle: "Uzaktan İzleme ve Bağlantı",
+          desc: "Uygun konfigürasyonlarda basınç, oksijen, sıcaklık ve nem verilerini uzaktan izlemeye ve servis planlamasına taşır.",
           features: [
             "Gerçek zamanlı uzaktan izleme: basınç, oksijen seviyesi, sıcaklık ve nem verileri canlı izlenir",
             "Çoklu cihaz yönetimi: birden fazla kabini tek bir dashboard'dan yönetin",
@@ -232,7 +233,7 @@ const TRANSLATIONS = {
         },
         ai: {
           title: "CityAI™",
-          subtitle: "Yapay Zeka Destekli Terapi Optimizasyonu",
+          subtitle: "Operatöre Yapay Zekâ Destekli Raporlama",
           desc: "Operasyonel verileri analiz ederek yetkili operatöre görünürlük ve raporlama desteği sağlar; klinik kararın veya operatörün yerine geçmez.",
           features: [
             "Operasyonel verilerin gösterimi ve özetlenmesi",
@@ -243,7 +244,7 @@ const TRANSLATIONS = {
         },
         sync: {
           title: "CitySync™",
-          subtitle: "Hastane Bilgi Sistemleriyle Tek Tık Entegrasyon",
+          subtitle: "Hastane ve İşletme Sistemleriyle Entegrasyon",
           desc: "Hastane veya işletme sistemleriyle veri alışverişi, onaylanan proje kapsamı ve doğrulanan arayüzlere göre planlanır.",
           features: [
             "Projeye özel veri arayüzü planlaması",
@@ -328,7 +329,7 @@ const TRANSLATIONS = {
       soloLounge: { title: "Oslo", tagline: "1 Kişi · Yatay Pozisyon", desc: "Yatay pozisyonda seans ihtiyacı olan kullanıcılar için özel olarak geliştirilmiş, tam donanımlı kabin." },
       solo: { title: "Dubai", tagline: "1 Kişi · Oturma Pozisyonu", desc: "Bireysel hiperbarik oksijen seansı için tasarlanmış kompakt, şık ve tam donanımlı kabin." },
       duo: { title: "Tokyo", tagline: "2 Kişi · Oturma Pozisyonu", desc: "Çift koltuklu, panoramik camlı kabin — eşler, partnerler veya hasta-refakatçi kullanımı için." },
-      duoPlus: { title: "Tokyo Plus", tagline: "2–4 People · Institutional", desc: "Klinikler, hastaneler ve profesyonel tesisler için yapılandırılabilir çok kişilik kabin." },
+      duoPlus: { title: "Tokyo Plus", tagline: "2–4 Kişi · Kurumsal", desc: "Klinikler, hastaneler ve profesyonel tesisler için yapılandırılabilir çok kişilik kabin." },
       quadCube: { title: "Milano", tagline: "4 Kişi · Geniş Kabin", desc: "Geniş iç hacimli küp tasarımıyla dört kişilik premium kabin — kapitone deri iç mekân ve LED aydınlatma." },
       nexus: { title: "Geneva", tagline: "6+ Kişi · Oturma Pozisyonu", desc: "Sağlık kurumları için büyük kapasiteli, modüler genişlemeye hazır profesyonel kabin." }
     },
@@ -1204,10 +1205,11 @@ const TRANSLATIONS = {
         { value: "24/7", label: "Remote Monitoring" },
         { value: "2007", label: "Team Engineering Experience" }
       ],
+      brand_film: { eyebrow: "PRODUCT FILM", title: "See the Chambers Up Close", text: "Watch our models in a short product film." },
       tech_teaser: {
         eyebrow: "TECHNOLOGY PLATFORM",
         title: "An Intelligent Ecosystem Inside the Chamber",
-        text: "The HBOT City Tech Series brings CityConnect™, CityOS™, CityAI™, CitySync™ and CityGuard™ together in one connected product architecture.",
+        text: "In supported configurations, brings pressure, oxygen, temperature and humidity data into remote monitoring and service planning.",
         cta: "Explore the Technology"
       },
       models_teaser: {
@@ -1323,12 +1325,12 @@ const TRANSLATIONS = {
     },
     technology: {
       header: { eyebrow: "TECHNOLOGY PLATFORM", title: "The HBOT City Tech Technology Ecosystem", subtitle: "Not just a control panel — a continuously evolving, connected and intelligent system." },
-      intro: "Every HBOT City Tech model includes CityConnect™, CityOS™, CityAI™, CitySync™ and CityGuard™ as standard. Together, these five platforms turn the chamber from a simple pressure vessel into an intelligent, connected and predictive system.",
+      intro: "HBOT City Tech models are built on the CityConnect™, CityOS™, CityAI™, CitySync™ and CityGuard™ components. Which component is included in which model, and to what scope, is stated in the quotation and technical file.",
       pillars: {
         connect: {
           title: "CityConnect™",
-          subtitle: "Continuous Connectivity, Uninterrupted Security",
-          desc: "The HBOT City Tech Series brings CityConnect™, CityOS™, CityAI™, CitySync™ and CityGuard™ together in one connected product architecture.",
+          subtitle: "Remote Monitoring and Connectivity",
+          desc: "In supported configurations, brings pressure, oxygen, temperature and humidity data into remote monitoring and service planning.",
           features: [
             "Real-time remote monitoring: your technician watches pressure, oxygen level, temperature and humidity data live",
             "Multi-device management: manage multiple chambers from a single dashboard",
@@ -1349,7 +1351,7 @@ const TRANSLATIONS = {
         },
         ai: {
           title: "CityAI™",
-          subtitle: "AI-supported session planning",
+          subtitle: "AI-Supported Reporting for Operators",
           desc: "Analyzes operational data to support authorized operators with visibility and reporting; it does not replace clinical judgment or the operator.",
           features: [
             "Operational-data visibility and summaries",
@@ -1360,7 +1362,7 @@ const TRANSLATIONS = {
         },
         sync: {
           title: "CitySync™",
-          subtitle: "One-Click Integration With Hospital Information Systems",
+          subtitle: "Integration With Hospital and Business Systems",
           desc: "Data exchange with hospital or business systems is planned to the approved project scope and verified interfaces.",
           features: [
             "Project-specific data-interface planning",
@@ -2290,10 +2292,11 @@ const TRANSLATIONS = {
         { value: "24/7", label: "Удалённый мониторинг" },
         { value: "2007", label: "Инженерный опыт команды" }
       ],
+      brand_film: { eyebrow: "ФИЛЬМ О ПРОДУКТЕ", title: "Камеры крупным планом", text: "Посмотрите наши модели в коротком фильме о продукте." },
       tech_teaser: {
         eyebrow: "ТЕХНОЛОГИЧЕСКАЯ ПЛАТФОРМА",
         title: "Интеллектуальная экосистема внутри камеры",
-        text: "Серия HBOT City Tech объединяет CityConnect™, CityOS™, CityAI™, CitySync™ и CityGuard™ в единой подключённой архитектуре.",
+        text: "В поддерживаемых конфигурациях передаёт данные о давлении, кислороде, температуре и влажности для удалённого мониторинга и планирования сервиса.",
         cta: "Изучить технологии"
       },
       models_teaser: {
@@ -2409,12 +2412,12 @@ const TRANSLATIONS = {
     },
     technology: {
       header: { eyebrow: "ТЕХНОЛОГИЧЕСКАЯ ПЛАТФОРМА", title: "Технологическая экосистема HBOT City Tech", subtitle: "Не просто панель управления — постоянно развивающаяся, подключённая и интеллектуальная система." },
-      intro: "Каждая модель HBOT City Tech включает в стандартной комплектации CityConnect™, CityOS™, CityAI™, CitySync™ и CityGuard™. Вместе эти пять платформ превращают камеру из простого лечебного устройства в интеллектуальную, подключённую и прогнозирующую систему.",
+      intro: "Модели HBOT City Tech построены на компонентах CityConnect™, CityOS™, CityAI™, CitySync™ и CityGuard™. Какие компоненты входят в конкретную модель и в каком объёме, указывается в коммерческом предложении и технической документации.",
       pillars: {
         connect: {
           title: "CityConnect™",
-          subtitle: "Постоянное подключение, непрерывная безопасность",
-          desc: "Серия HBOT City Tech объединяет CityConnect™, CityOS™, CityAI™, CitySync™ и CityGuard™ в единой подключённой архитектуре.",
+          subtitle: "Удалённый мониторинг и подключение",
+          desc: "В поддерживаемых конфигурациях передаёт данные о давлении, кислороде, температуре и влажности для удалённого мониторинга и планирования сервиса.",
           features: [
             "Удалённый мониторинг в реальном времени: техник наблюдает данные о давлении, уровне кислорода, температуре и влажности в прямом эфире",
             "Управление несколькими устройствами: управляйте несколькими камерами с единой панели",
@@ -2435,7 +2438,7 @@ const TRANSLATIONS = {
         },
         ai: {
           title: "CityAI™",
-          subtitle: "Оптимизация сеансов с помощью ИИ",
+          subtitle: "Отчётность для операторов с поддержкой ИИ",
           desc: "Анализирует эксплуатационные данные, помогая уполномоченным операторам с наблюдением и отчётностью; не заменяет клиническое суждение или оператора.",
           features: [
             "Наблюдение и сводки по эксплуатационным данным",
@@ -2446,7 +2449,7 @@ const TRANSLATIONS = {
         },
         sync: {
           title: "CitySync™",
-          subtitle: "Интеграция с больничными информационными системами в один клик",
+          subtitle: "Интеграция с больничными и бизнес-системами",
           desc: "Обмен данными с больничными или бизнес-системами планируется в утверждённом объёме проекта и с проверенными интерфейсами.",
           features: [
             "Project-specific data-interface planning",
@@ -2456,7 +2459,7 @@ const TRANSLATIONS = {
         },
         guard: {
           title: "CityGuard™",
-          subtitle: "Connected Condition & Maintenance Support",
+          subtitle: "Подключённый контроль состояния и обслуживания",
           desc: "Подключённый слой обслуживания, поддерживающий контроль состояния, регистрацию оповещений и плановые сервисные работы.",
           features: [
             "Наблюдение за состоянием системы и зарегистрированные оповещения",
@@ -2531,7 +2534,7 @@ const TRANSLATIONS = {
       soloLounge: { title: "Oslo", tagline: "1 человек · Положение лёжа", desc: "Полностью укомплектованная камера, разработанная специально для пользователей, нуждающихся в сеансах в положении лёжа." },
       solo: { title: "Dubai", tagline: "1 человек · Положение сидя", desc: "Компактная, элегантная, полностью укомплектованная камера для индивидуальных сеансов гипербарической оксигенации." },
       duo: { title: "Tokyo", tagline: "2 человека · Положение сидя", desc: "Двухместная камера с панорамным окном — для пар, партнёров или пациента с сопровождающим." },
-      duoPlus: { title: "Tokyo Plus", tagline: "2–4 People · Institutional", desc: "Конфигурируемая многоместная камера для клиник, больниц и профессиональных объектов." },
+      duoPlus: { title: "Tokyo Plus", tagline: "2–4 человека · Для учреждений", desc: "Конфигурируемая многоместная камера для клиник, больниц и профессиональных объектов." },
       quadCube: { title: "Milano", tagline: "4 человека · Просторная кабина", desc: "Четырёхместная премиум-кабина с просторным кубическим интерьером — стёганая кожа и LED-подсветка." },
       nexus: { title: "Geneva", tagline: "6+ человек · Положение сидя", desc: "Камера госпитального класса большой вместимости с модульным расширением для медицинских учреждений." }
     },
@@ -3376,10 +3379,11 @@ const TRANSLATIONS = {
         { value: "24/7", label: "مراقبة عن بُعد" },
         { value: "2007", label: "خبرة الفريق الهندسية" }
       ],
+      brand_film: { eyebrow: "فيلم المنتج", title: "شاهد الغرف عن قرب", text: "شاهد طرازاتنا في فيلم قصير عن المنتج." },
       tech_teaser: {
         eyebrow: "منصة التقنية",
         title: "نظام بيئي ذكي داخل الغرفة",
-        text: "تجمع سلسلة HBOT City Tech بين CityConnect™ وCityOS™ وCityAI™ وCitySync™ وCityGuard™ ضمن بنية منتج متصلة واحدة.",
+        text: "في التهيئات المدعومة، ينقل بيانات الضغط والأكسجين ودرجة الحرارة والرطوبة إلى المراقبة عن بُعد وتخطيط الخدمة.",
         cta: "استكشف التقنية"
       },
       models_teaser: {
@@ -3488,8 +3492,8 @@ const TRANSLATIONS = {
       pillars: {
         connect: {
           title: "CityConnect™",
-          subtitle: "اتصال مستمر، أمان بلا انقطاع",
-          desc: "تجمع سلسلة HBOT City Tech بين CityConnect™ وCityOS™ وCityAI™ وCitySync™ وCityGuard™ ضمن بنية منتج متصلة واحدة.",
+          subtitle: "المراقبة عن بُعد والاتصال",
+          desc: "في التهيئات المدعومة، ينقل بيانات الضغط والأكسجين ودرجة الحرارة والرطوبة إلى المراقبة عن بُعد وتخطيط الخدمة.",
           features: [
             "مراقبة عن بُعد في الوقت الفعلي: يراقب الفني بيانات الضغط ومستوى الأكسجين ودرجة الحرارة والرطوبة مباشرة",
             "إدارة أجهزة متعددة: أدر عدة غرف من لوحة تحكم واحدة",
@@ -3510,7 +3514,7 @@ const TRANSLATIONS = {
         },
         ai: {
           title: "CityAI™",
-          subtitle: "تحسين الجلسة المدعوم بالذكاء الاصطناعي",
+          subtitle: "تقارير للمشغل مدعومة بالذكاء الاصطناعي",
           desc: "يحلل البيانات التشغيلية لدعم المشغل المعتمد بالرؤية والتقارير، ولا يحل محل الحكم السريري أو المشغل.",
           features: [
             "عرض البيانات التشغيلية وتلخيصها",
@@ -3521,7 +3525,7 @@ const TRANSLATIONS = {
         },
         sync: {
           title: "CitySync™",
-          subtitle: "تكامل بنقرة واحدة مع أنظمة معلومات المستشفيات",
+          subtitle: "التكامل مع أنظمة المستشفيات والأعمال",
           desc: "يُخطط تبادل البيانات مع أنظمة المستشفى أو الأعمال وفق نطاق المشروع والواجهات التي تم التحقق منها.",
           features: [
             "تخطيط واجهة بيانات خاصة بالمشروع",
@@ -3606,7 +3610,7 @@ const TRANSLATIONS = {
       soloLounge: { title: "Oslo", tagline: "شخص واحد · وضعية الاستلقاء", desc: "غرفة كاملة التجهيز طُوّرت خصيصاً للمستخدمين الذين يحتاجون للجلسة في وضعية الاستلقاء." },
       solo: { title: "Dubai", tagline: "شخص واحد · وضعية الجلوس", desc: "غرفة مدمجة وأنيقة وكاملة التجهيز مصممة للجلسات الفردية بالأكسجين عالي الضغط." },
       duo: { title: "Tokyo", tagline: "شخصان · وضعية الجلوس", desc: "غرفة بمقعدين ونافذة بانورامية — للأزواج أو الشركاء أو استخدام المريض مع مرافق." },
-      duoPlus: { title: "Tokyo Plus", tagline: "2–4 People · Institutional", desc: "غرفة متعددة المستخدمين قابلة للتهيئة للعيادات والمستشفيات والمنشآت المهنية." },
+      duoPlus: { title: "Tokyo Plus", tagline: "2–4 أشخاص · للمؤسسات", desc: "غرفة متعددة المستخدمين قابلة للتهيئة للعيادات والمستشفيات والمنشآت المهنية." },
       quadCube: { title: "Milano", tagline: "4 أشخاص · مقصورة واسعة", desc: "مقصورة فاخرة لأربعة أشخاص بداخلية واسعة بتصميم مكعّب — جلد مبطّن وإضاءة LED محيطية." },
       nexus: { title: "Geneva", tagline: "6+ أشخاص · وضعية الجلوس", desc: "غرفة بمستوى المستشفيات وسعة كبيرة قابلة للتوسع المعياري، مصممة للمؤسسات الطبية." }
     },
@@ -4450,10 +4454,11 @@ const TRANSLATIONS = {
         { value: "24/7", label: "Monitorización Remota" },
         { value: "2007", label: "Experiencia de Ingeniería del Equipo" }
       ],
+      brand_film: { eyebrow: "VÍDEO DEL PRODUCTO", title: "Vea las Cámaras de Cerca", text: "Vea nuestros modelos en un breve vídeo del producto." },
       tech_teaser: {
         eyebrow: "PLATAFORMA TECNOLÓGICA",
         title: "Un Ecosistema Inteligente Dentro de la Cámara",
-        text: "La serie HBOT City Tech integra CityConnect™, CityOS™, CityAI™, CitySync™ y CityGuard™ en una arquitectura de producto conectada.",
+        text: "En las configuraciones compatibles, lleva los datos de presión, oxígeno, temperatura y humedad a la monitorización remota y a la planificación del servicio.",
         cta: "Explorar la Tecnología"
       },
       models_teaser: {
@@ -4569,12 +4574,12 @@ const TRANSLATIONS = {
     },
     technology: {
       header: { eyebrow: "PLATAFORMA TECNOLÓGICA", title: "El Ecosistema Tecnológico HBOT City Tech", subtitle: "No es solo un panel de control — es un sistema conectado e inteligente en constante evolución." },
-      intro: "Cada modelo HBOT City Tech incluye de serie CityConnect™, CityOS™, CityAI™, CitySync™ y CityGuard™. Juntas, estas cinco plataformas transforman la cámara de un simple dispositivo para sesiones en un sistema inteligente, conectado y predictivo.",
+      intro: "Los modelos HBOT City Tech se basan en los componentes CityConnect™, CityOS™, CityAI™, CitySync™ y CityGuard™. Qué componente incluye cada modelo, y con qué alcance, se indica en la oferta y en el expediente técnico.",
       pillars: {
         connect: {
           title: "CityConnect™",
-          subtitle: "Conectividad Continua, Seguridad Ininterrumpida",
-          desc: "La serie HBOT City Tech integra CityConnect™, CityOS™, CityAI™, CitySync™ y CityGuard™ en una arquitectura de producto conectada.",
+          subtitle: "Monitorización Remota y Conectividad",
+          desc: "En las configuraciones compatibles, lleva los datos de presión, oxígeno, temperatura y humedad a la monitorización remota y a la planificación del servicio.",
           features: [
             "Monitorización remota en tiempo real: tu técnico observa en vivo los datos de presión, nivel de oxígeno, temperatura y humedad",
             "Gestión de múltiples dispositivos: administra varias cámaras desde un único panel de control",
@@ -4595,7 +4600,7 @@ const TRANSLATIONS = {
         },
         ai: {
           title: "CityAI™",
-          subtitle: "Optimización de la Sesión Impulsada por IA",
+          subtitle: "Informes para Operadores con Apoyo de IA",
           desc: "Analiza los datos operativos para apoyar a los operadores autorizados con visibilidad e informes; no sustituye el criterio clínico ni al operador.",
           features: [
             "Visibilidad y resúmenes de datos operativos",
@@ -4606,7 +4611,7 @@ const TRANSLATIONS = {
         },
         sync: {
           title: "CitySync™",
-          subtitle: "Integración con un Solo Clic con los Sistemas de Información Hospitalaria",
+          subtitle: "Integración con Sistemas Hospitalarios y de Gestión",
           desc: "El intercambio de datos con sistemas hospitalarios o de gestión se planifica conforme al alcance aprobado del proyecto y a interfaces verificadas.",
           features: [
             "Project-specific data-interface planning",
@@ -4616,7 +4621,7 @@ const TRANSLATIONS = {
         },
         guard: {
           title: "CityGuard™",
-          subtitle: "Connected Condition & Maintenance Support",
+          subtitle: "Estado y Mantenimiento Conectados",
           desc: "Una capa de mantenimiento conectada que da soporte a la visibilidad del estado, las alertas registradas y los trabajos de servicio planificados.",
           features: [
             "Visibilidad del estado del sistema y alertas registradas",
@@ -4691,7 +4696,7 @@ const TRANSLATIONS = {
       soloLounge: { title: "Oslo", tagline: "1 Persona · Posición Tumbada", desc: "Una cámara totalmente equipada, desarrollada específicamente para usuarios que necesitan sesiones en posición tumbada." },
       solo: { title: "Dubai", tagline: "1 Persona · Posición Sentada", desc: "Una cámara compacta, elegante y totalmente equipada, diseñada para sesiones individuales de oxígeno hiperbárico." },
       duo: { title: "Tokyo", tagline: "2 Personas · Posición Sentada", desc: "Una cámara de doble asiento con ventana panorámica — para parejas, acompañantes o uso paciente-acompañante." },
-      duoPlus: { title: "Tokyo Plus", tagline: "2–4 People · Institutional", desc: "Cámara multiusuario configurable para clínicas, hospitales e instalaciones profesionales." },
+      duoPlus: { title: "Tokyo Plus", tagline: "2–4 Personas · Institucional", desc: "Cámara multiusuario configurable para clínicas, hospitales e instalaciones profesionales." },
       quadCube: { title: "Milano", tagline: "4 Personas · Cabina Espaciosa", desc: "Una cabina premium para cuatro personas con un interior espacioso de diseño cúbico — tapicería de cuero acolchado e iluminación ambiental LED." },
       nexus: { title: "Geneva", tagline: "6+ Personas · Posición Sentada", desc: "Una cámara de nivel hospitalario y gran capacidad, con expansión modular, diseñada para instituciones médicas." }
     },
@@ -5535,10 +5540,11 @@ const TRANSLATIONS = {
         { value: "24/7", label: "Monitoramento Remoto" },
         { value: "2007", label: "Experiência de Engenharia da Equipe" }
       ],
+      brand_film: { eyebrow: "FILME DO PRODUTO", title: "Veja as Câmaras de Perto", text: "Veja nossos modelos em um breve filme do produto." },
       tech_teaser: {
         eyebrow: "PLATAFORMA TECNOLÓGICA",
         title: "Um Ecossistema Inteligente Dentro da Câmara",
-        text: "A série HBOT City Tech reúne CityConnect™, CityOS™, CityAI™, CitySync™ e CityGuard™ numa arquitetura de produto conectada.",
+        text: "Nas configurações compatíveis, leva os dados de pressão, oxigênio, temperatura e umidade para o monitoramento remoto e o planejamento de serviço.",
         cta: "Conheça a Tecnologia"
       },
       models_teaser: {
@@ -5654,12 +5660,12 @@ const TRANSLATIONS = {
     },
     technology: {
       header: { eyebrow: "PLATAFORMA TECNOLÓGICA", title: "O Ecossistema Tecnológico HBOT City Tech", subtitle: "Não é apenas um painel de controle — é um sistema conectado, inteligente e em constante evolução." },
-      intro: "Cada modelo HBOT City Tech inclui de série o CityConnect™, CityOS™, CityAI™, CitySync™ e CityGuard™. Juntas, essas cinco plataformas transformam a câmara de um simples equipamento de sessões em um sistema inteligente, conectado e preditivo.",
+      intro: "Os modelos HBOT City Tech são construídos sobre os componentes CityConnect™, CityOS™, CityAI™, CitySync™ e CityGuard™. Quais componentes cada modelo inclui, e com que escopo, é indicado na proposta e no dossiê técnico.",
       pillars: {
         connect: {
           title: "CityConnect™",
-          subtitle: "Conectividade Contínua, Segurança Ininterrupta",
-          desc: "A série HBOT City Tech reúne CityConnect™, CityOS™, CityAI™, CitySync™ e CityGuard™ numa arquitetura de produto conectada.",
+          subtitle: "Monitoramento Remoto e Conectividade",
+          desc: "Nas configurações compatíveis, leva os dados de pressão, oxigênio, temperatura e umidade para o monitoramento remoto e o planejamento de serviço.",
           features: [
             "Monitoramento remoto em tempo real: seu técnico acompanha ao vivo os dados de pressão, nível de oxigênio, temperatura e umidade",
             "Gestão de múltiplos dispositivos: gerencie várias câmaras a partir de um único painel",
@@ -5680,7 +5686,7 @@ const TRANSLATIONS = {
         },
         ai: {
           title: "CityAI™",
-          subtitle: "Otimização de Sessão Potencializada por IA",
+          subtitle: "Relatórios para Operadores com Apoio de IA",
           desc: "Analisa dados operacionais para apoiar operadores autorizados com visibilidade e relatórios; não substitui o julgamento clínico nem o operador.",
           features: [
             "Visibilidade e resumos de dados operacionais",
@@ -5691,7 +5697,7 @@ const TRANSLATIONS = {
         },
         sync: {
           title: "CitySync™",
-          subtitle: "Integração com Sistemas de Informação Hospitalar em Um Clique",
+          subtitle: "Integração com Sistemas Hospitalares e de Gestão",
           desc: "A troca de dados com sistemas hospitalares ou de gestão é planejada conforme o escopo aprovado do projeto e interfaces verificadas.",
           features: [
             "Project-specific data-interface planning",
@@ -5701,7 +5707,7 @@ const TRANSLATIONS = {
         },
         guard: {
           title: "CityGuard™",
-          subtitle: "Connected Condition & Maintenance Support",
+          subtitle: "Condição e Manutenção Conectadas",
           desc: "Uma camada de manutenção conectada que apoia a visibilidade de condição, os alertas registrados e os trabalhos de serviço planejados.",
           features: [
             "Visibilidade da condição do sistema e alertas registrados",
@@ -5776,7 +5782,7 @@ const TRANSLATIONS = {
       soloLounge: { title: "Oslo", tagline: "1 Pessoa · Posição Deitada", desc: "Uma câmara totalmente equipada, desenvolvida especificamente para usuários que precisam de sessões na posição deitada." },
       solo: { title: "Dubai", tagline: "1 Pessoa · Posição Sentada", desc: "Uma câmara compacta, elegante e totalmente equipada, projetada para sessões individuais de oxigénio hiperbárico." },
       duo: { title: "Tokyo", tagline: "2 Pessoas · Posição Sentada", desc: "Uma câmara com dois assentos e janela panorâmica — para casais, parceiros ou uso paciente-acompanhante." },
-      duoPlus: { title: "Tokyo Plus", tagline: "2–4 People · Institutional", desc: "Câmara multiusuário configurável para clínicas, hospitais e instalações profissionais." },
+      duoPlus: { title: "Tokyo Plus", tagline: "2–4 Pessoas · Institucional", desc: "Câmara multiusuário configurável para clínicas, hospitais e instalações profissionais." },
       quadCube: { title: "Milano", tagline: "4 Pessoas · Cabine Espaçosa", desc: "Uma cabine premium para quatro pessoas com interior espaçoso em design cubo — estofamento em couro acolchoado e iluminação ambiente em LED." },
       nexus: { title: "Geneva", tagline: "6+ Pessoas · Posição Sentada", desc: "Uma câmara de grande capacidade e nível hospitalar, com expansão modular, construída para instituições médicas." }
     },
@@ -6620,10 +6626,11 @@ const TRANSLATIONS = {
         { value: "24/7", label: "Fernüberwachung" },
         { value: "2007", label: "Ingenieurserfahrung des Teams" }
       ],
+      brand_film: { eyebrow: "PRODUKTFILM", title: "Die Kammern aus der Nähe", text: "Sehen Sie unsere Modelle in einem kurzen Produktfilm." },
       tech_teaser: {
         eyebrow: "TECHNOLOGIEPLATTFORM",
         title: "Ein intelligentes Ökosystem in der Kammer",
-        text: "Die HBOT City Tech-Serie vereint CityConnect™, CityOS™, CityAI™, CitySync™ und CityGuard™ in einer vernetzten Produktarchitektur.",
+        text: "In unterstützten Konfigurationen führt es Druck-, Sauerstoff-, Temperatur- und Feuchtedaten in Fernüberwachung und Serviceplanung zusammen.",
         cta: "Technologie entdecken"
       },
       models_teaser: {
@@ -6739,12 +6746,12 @@ const TRANSLATIONS = {
     },
     technology: {
       header: { eyebrow: "TECHNOLOGIEPLATTFORM", title: "Das HBOT City Tech-Technologie-Ökosystem", subtitle: "Nicht nur ein Bedienfeld — ein sich ständig weiterentwickelndes, vernetztes und intelligentes System." },
-      intro: "Jedes HBOT City Tech-Modell umfasst serienmäßig CityConnect™, CityOS™, CityAI™, CitySync™ und CityGuard™. Gemeinsam verwandeln diese fünf Plattformen die Kammer von einem einfachen Gerät in ein intelligentes, vernetztes und vorausschauendes System.",
+      intro: "HBOT City Tech-Modelle basieren auf den Komponenten CityConnect™, CityOS™, CityAI™, CitySync™ und CityGuard™. Welche Komponente in welchem Modell und in welchem Umfang enthalten ist, steht im Angebot und in der technischen Dokumentation.",
       pillars: {
         connect: {
           title: "CityConnect™",
-          subtitle: "Dauerhafte Konnektivität, ununterbrochene Sicherheit",
-          desc: "Die HBOT City Tech-Serie vereint CityConnect™, CityOS™, CityAI™, CitySync™ und CityGuard™ in einer vernetzten Produktarchitektur.",
+          subtitle: "Fernüberwachung und Konnektivität",
+          desc: "In unterstützten Konfigurationen führt es Druck-, Sauerstoff-, Temperatur- und Feuchtedaten in Fernüberwachung und Serviceplanung zusammen.",
           features: [
             "Echtzeit-Fernüberwachung: Ihr Techniker verfolgt Druck-, Sauerstoff-, Temperatur- und Feuchtigkeitsdaten live",
             "Verwaltung mehrerer Geräte: Steuern Sie mehrere Kammern über ein einziges Dashboard",
@@ -6765,7 +6772,7 @@ const TRANSLATIONS = {
         },
         ai: {
           title: "CityAI™",
-          subtitle: "KI-gestützte Sitzungsplanung",
+          subtitle: "KI-gestützte Berichte für Bediener",
           desc: "Analysiert Betriebsdaten, um autorisierte Bediener mit Transparenz und Berichten zu unterstützen; ersetzt weder die klinische Beurteilung noch den Bediener.",
           features: [
             "Transparenz und Zusammenfassungen von Betriebsdaten",
@@ -6776,7 +6783,7 @@ const TRANSLATIONS = {
         },
         sync: {
           title: "CitySync™",
-          subtitle: "Integration in Krankenhausinformationssysteme mit einem Klick",
+          subtitle: "Integration in Krankenhaus- und Unternehmenssysteme",
           desc: "Der Datenaustausch mit Krankenhaus- oder Unternehmenssystemen wird im freigegebenen Projektumfang und mit verifizierten Schnittstellen geplant.",
           features: [
             "Project-specific data-interface planning",
@@ -6786,7 +6793,7 @@ const TRANSLATIONS = {
         },
         guard: {
           title: "CityGuard™",
-          subtitle: "Connected Condition & Maintenance Support",
+          subtitle: "Vernetzte Zustands- und Wartungsunterstützung",
           desc: "Eine vernetzte Wartungsebene, die Zustandstransparenz, protokollierte Alarme und geplante Servicearbeiten unterstützt.",
           features: [
             "Transparenz über den Systemzustand und protokollierte Alarme",
@@ -6861,7 +6868,7 @@ const TRANSLATIONS = {
       soloLounge: { title: "Oslo", tagline: "1 Person · Liegende Position", desc: "Eine voll ausgestattete Kammer, die speziell für Nutzer entwickelt wurde, die eine Sitzung in liegender Position benötigen." },
       solo: { title: "Dubai", tagline: "1 Person · Sitzende Position", desc: "Eine kompakte, elegante, voll ausgestattete Kammer für die individuelle hyperbare Sauerstoffanwendung." },
       duo: { title: "Tokyo", tagline: "2 Personen · Sitzende Position", desc: "Eine Zweiplatz-Kammer mit Panoramafenster — für Paare, Partner oder die Nutzung mit Begleitperson." },
-      duoPlus: { title: "Tokyo Plus", tagline: "2–4 People · Institutional", desc: "Eine konfigurierbare Mehrpersonenkammer für Kliniken, Krankenhäuser und professionelle Einrichtungen." },
+      duoPlus: { title: "Tokyo Plus", tagline: "2–4 Personen · Institutionell", desc: "Eine konfigurierbare Mehrpersonenkammer für Kliniken, Krankenhäuser und professionelle Einrichtungen." },
       quadCube: { title: "Milano", tagline: "4 Personen · Geräumige Kabine", desc: "Eine Premium-Kabine für vier Personen mit geräumigem Cube-Design-Innenraum — gesteppte Lederpolsterung und LED-Ambientebeleuchtung." },
       nexus: { title: "Geneva", tagline: "6+ Personen · Sitzende Position", desc: "Eine großvolumige Kammer in Krankenhausqualität mit modularer Erweiterung, konzipiert für medizinische Einrichtungen." }
     },
