@@ -3185,11 +3185,31 @@
     /* ?intro=1 ile perde tekrar izlenebilir (önizleme/QA için); bu durumda
        oturum kaydı ve hareket tercihi atlanır. */
     const force = new URLSearchParams(window.location.search).get("intro") === "1";
+    const root = document.documentElement;
+    /* ci-handoff.js koyu zemini koyduysa: perde onun üstüne animasyonsuz
+       gelir, zemin yarım saniyede solar (perdenin bulanık kabin fotoğrafı
+       böylece yumuşakça belirir). Perde gösterilmeyecekse zemin
+       yumuşakça kalkar. */
+    const liftPending = (soft) => {
+      if (!root.classList.contains("ci-pending")) return;
+      if (!soft) { root.classList.remove("ci-pending"); return; }
+      root.classList.add("ci-pending-out");
+      setTimeout(() => root.classList.remove("ci-pending", "ci-pending-out"), 520);
+    };
     if (!force) {
-      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      try { if (sessionStorage.getItem(CONFIG_INTRO_KEY)) return; } catch (e) { /* gizli sekme: yine göster */ }
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { liftPending(true); return; }
+      try { if (sessionStorage.getItem(CONFIG_INTRO_KEY)) { liftPending(true); return; } } catch (e) { /* gizli sekme: yine göster */ }
     }
-    buildConfigIntro(dict, { force: force, holdMs: 6000 });
+    const intro = buildConfigIntro(dict, { force: force, holdMs: 6000 });
+    if (!intro) { liftPending(true); return; }
+    /* Örtünün kendi emniyet solması başladıysa (sayfa çok geç yüklendi) perde
+       normal içeri solsun; başlamadıysa animasyonsuz devral. */
+    if (root.classList.contains("ci-pending") && performance.now() < 2900) {
+      intro.el.setAttribute("data-instant", "1");
+      requestAnimationFrame(() => requestAnimationFrame(() => liftPending(true)));
+    } else {
+      liftPending(false);
+    }
   }
 
   /* ---- Ara sahne: konfigüratöre tıklayınca sayfa AÇILMADAN önce klip ----
@@ -3723,9 +3743,47 @@
     check();
   }
 
+  /* 04.12.2026 — geçiş titremesi: sıradaki slaydın fotoğrafı ilk kez
+     ekrana geldiği karede çözülüyordu. Ölçtük: ilk turda her geçişte
+     300-400 ms'lik takılma, çapraz geçiş 0'dan %53'e tek karede zıplıyordu;
+     ikinci turda (görsel önbellekte) takılma yok. Artık slaydın görselleri
+     önceden çözülüyor ve geçiş, çözülme bitince (en fazla 1,5 sn beklenerek)
+     başlıyor. */
+  function heroSlideUrls(slide) {
+    const urls = [];
+    const bg = slide.style.backgroundImage || "";
+    const m = bg.match(/url\(["']?([^"')]+)["']?\)/);
+    if (m) urls.push(m[1]);
+    ["data-bg", "data-still"].forEach((a) => { const u = slide.getAttribute(a); if (u) urls.push(u); });
+    const v = slide.querySelector(".hero-film");
+    if (v && v.poster) urls.push(v.poster);
+    return Array.from(new Set(urls));
+  }
+  const heroDecoded = new Map();
+  function heroDecode(slide) {
+    if (!slide) return Promise.resolve();
+    const jobs = heroSlideUrls(slide).map((u) => {
+      if (!heroDecoded.has(u)) {
+        const img = new Image();
+        img.decoding = "async";
+        img.src = u;
+        heroDecoded.set(u, (img.decode ? img.decode() : Promise.resolve()).then(() => img).catch(() => null));
+      }
+      return heroDecoded.get(u);
+    });
+    return Promise.all(jobs);
+  }
+
   function scheduleHeroAdvance(ms) {
     if (heroTimer) clearTimeout(heroTimer);
-    heroTimer = setTimeout(() => goToHeroSlide(heroSlideIndex + 1), ms);
+    const timer = setTimeout(() => {
+      const next = heroSlides[(heroSlideIndex + 1) % heroSlides.length];
+      let gone = false;
+      const go = () => { if (gone || heroTimer !== timer) return; gone = true; goToHeroSlide(heroSlideIndex + 1); };
+      heroDecode(next).then(go);
+      setTimeout(go, 1500);
+    }, ms);
+    heroTimer = timer;
   }
 
   function goToHeroSlide(index) {
@@ -3826,6 +3884,8 @@
           slide.removeAttribute("data-bg");
         }
       });
+      /* Görselleri sırayla, boşta önceden çöz (bkz. heroDecode). */
+      heroSlides.reduce((p, slide) => p.then(() => heroDecode(slide)), Promise.resolve());
     };
     if ("requestIdleCallback" in window) requestIdleCallback(deferredLoad, { timeout: 3000 });
     else setTimeout(deferredLoad, 1500);

@@ -1945,6 +1945,18 @@ html.ci-handoff::after {
 }
 html.ci-handoff.ci-handoff-out::after { animation: ciHandoffOutNow 600ms cubic-bezier(.4,0,.2,1) both; }
 @keyframes ciHandoffOut { from { opacity: 1; } to { opacity: 0; } }
+/* 04.12.2026: doğrudan girişte perde gelene kadar aynı zemin (ci-handoff.js).
+   Emniyet: betik takılırsa örtü 3 sn'de kendiliğinden kalkar. */
+html.ci-pending::after {
+  content: ""; position: fixed; inset: 0; z-index: 9001; pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(5,7,10,.56) 0%, rgba(5,7,10,.32) 45%, rgba(5,7,10,.78) 100%),
+    radial-gradient(ellipse at 50% 40%, #0d1620 0%, #05070a 62%);
+  animation: ciHandoffOut 500ms cubic-bezier(.4,0,.2,1) 3000ms both;
+}
+html.ci-pending-out::after { animation: ciHandoffOutNow 500ms cubic-bezier(.4,0,.2,1) both; }
+/* perde zaten koyu zeminin üstüne geliyor: içeri solma yok */
+.config-intro[data-instant="1"] { animation: none; }
 @keyframes ciHandoffOutNow { from { opacity: 1; } to { opacity: 0; } }
 
 /* Site açılışı (site-splash.js): ana sayfaya dışarıdan her girişte ~4 sn logo filmi.
