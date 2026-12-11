@@ -3,6 +3,16 @@ services:
     name: hbot-site
     runtime: static
     staticPublishPath: ./site
+    routes:
+      - type: redirect
+        source: /en/hyperbaric-chamber-solutions.html
+        destination: /en/cozumler.html
+      - type: redirect
+        source: /en/hyperbaric-chamber-manufacturer.html
+        destination: /en/cozumler.html
+      - type: redirect
+        source: /hiperbarik-oksijen-odasi-ureticisi.html
+        destination: /hiperbarik-oksijen-odasi-cozumleri.html
     headers:
       - path: /*
         name: Strict-Transport-Security
