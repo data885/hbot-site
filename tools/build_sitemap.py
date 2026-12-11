@@ -55,6 +55,11 @@ HREFLANG_EXTRA = [
 SITEMAP_EXCLUDE = {
     "404.html",
     "ar-view.html", "tint_preview.html",
+    # Meta-refresh stubs. They are noindex and, where Render routes apply,
+    # permanently redirected. Listing them splits ranking signals.
+    "hiperbarik-oksijen-odasi-ureticisi.html",
+    "hyperbaric-chamber-manufacturer.html",
+    "hyperbaric-chamber-solutions.html",
 }
 
 

@@ -2,16 +2,16 @@ const TRANSLATIONS = {
   tr: {
     dir: "ltr",
     meta: {
-      home: { title: "HBOT Chamber Tech | HBOT City Tech Serisi Hiperbarik Oksijen Odaları", desc: "IoT bağlantılı, yapay zeka destekli hiperbarik oksijen odaları. HBOT City Tech Serisi ile zirvede nefes alın." },
+      home: { title: "HBOT | Hiperbarik Oksijen Odaları | Klinik ve Otel", desc: "Klinik, otel spa ve wellness için ticari HBOT sistemleri. Altı model, 1,3–6,0 ATA. Kurulum ve eğitim teklifte." },
       technology: { title: "Teknoloji | HBOT Chamber Tech", desc: "CityConnect, CityOS, CityAI, CitySync ve CityGuard — HBOT City Tech Serisi'nin bağlı, akıllı teknoloji platformu." },
-      models: { title: "Modeller | HBOT Chamber Tech", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano ve Geneva — altı farklı hiperbarik oksijen odası modeli." },
+      models: { title: "Ticari HBOT Modelleri | 1,3–6,0 ATA", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano ve Geneva. Wellness 1,3–1,5 ATA; profesyonel ve klinik sınıf 6,0 ATA seviyesine kadar." },
       soloLounge: { title: "Oslo | HBOT Chamber Tech", desc: "Yatay pozisyonda seans için tasarlanmış tek kişilik hiperbarik oksijen odası." },
-      solo: { title: "Dubai | HBOT Chamber Tech", desc: "Bireysel kullanım için kompakt, tam donanımlı hiperbarik oksijen odası." },
+      solo: { title: "BAE ve Dubai için Hiperbarik Kabin | HBOT Dubai", desc: "Dubai, klinik ve wellness için 1 kişilik oturmalı HBOT kabinidir, 1,3–1,5 ATA. Hazır ünite Körfez teslimatı en fazla 10 gün." },
       duo: { title: "Tokyo | HBOT Chamber Tech", desc: "İki kişilik paylaşımlı hiperbarik oksijen kabini." },
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Kurumsal kullanım için 2-4 kişilik, yüksek basınçlı hiperbarik oksijen odası." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Dört kişilik, geniş iç hacimli küp tasarım hiperbarik oksijen odası." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Hastane sınıfı, altı ve üzeri kişilik büyük kapasiteli hiperbarik oksijen odası." },
-      hbotInfo: { title: "HBOT Nedir? | HBOT Chamber Tech", desc: "Hiperbarik oksijen terapisi (HBOT) nedir, nerede kullanılır ve hangi amaçlarla tercih edilir." },
+      hbotInfo: { title: "HBOT | Hiperbarik Oksijen Odaları | Klinik ve Wellness", desc: "HBOT nedir? Klinik, otel ve wellness için hiperbarik oksijen odaları: kapasite, 1,3–6,0 ATA, maske ve kurulum." },
       configurator: {
         title: "Konfigüratör | HBOT Chamber Tech", desc: "Kendi HBOT City Tech kabininizi yapılandırın: model, basınç seviyesi ve ek özellikler seçerek anında fiyat tahmini alın." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Hiperbarik oksijen seansı hakkında güncel araştırmalar, haberler ve gelişmeler." },
@@ -430,7 +430,7 @@ const TRANSLATIONS = {
       ]
     },
     hbotInfo: {
-      header: { eyebrow: "BİLGİ MERKEZİ", title: "HBOT Nedir?", subtitle: "Hiperbarik oksijen seansı hakkında bilmeniz gerekenler." },
+      header: { eyebrow: "BİLGİ MERKEZİ", title: "HBOT: Hiperbarik Oksijen Odaları", subtitle: "Klinik, otel, wellness ve bireysel kullanım için hiperbarik oksijen odaları." },
       whatIsHboc: { title: "Hiperbarik Oksijen Odası (HBOC) Nedir?", text: "Hiperbarik oksijen odaları, kişilerin normal atmosfer basıncından daha yüksek basınçta yüksek konsantrasyonlu oksijen solumasını sağlayan, özel olarak tasarlanmış basınçlı kabinlerdir. Bu kabinler hiperbarik oksijen terapisi (HBOT) için kullanılır. Wellness serisi tıbbi cihaz olarak sunulmaz ve belirli bir sonuç vaat edilmez." },
       whyNeeded: { title: "HBOC Ne İçin Kullanılır?", text: "HBOC kabinleri, kullanıcıların %93–95 konsantrasyonda oksijen soluduğu kontrollü ve basınçlı bir ortam sunar. Bu kabinler; sağlık kuruluşlarına, wellness merkezlerine, spor kliniklerine ve bireysel kullanıcılara hizmet verir." },
       whatIsHbot: {
@@ -1120,16 +1120,16 @@ const TRANSLATIONS = {
   en: {
     dir: "ltr",
     meta: {
-      home: { title: "Hyperbaric Oxygen Chamber Technology | HBOT Chamber Tech", desc: "Explore single-person and multiplace hyperbaric oxygen chambers for clinics, hospitals and wellness facilities, designed in Türkiye with connected technology." },
+      home: { title: "HBOT | Hyperbaric Oxygen Chambers for Clinics and Hotels", desc: "Commercial HBOT systems and hyperbaric oxygen chambers for clinics, hotel spas and wellness centers. Six models, 1.3–6.0 ATA." },
       technology: { title: "Technology | HBOT Chamber Tech", desc: "CityConnect, CityOS, CityAI, CitySync and CityGuard — the connected, intelligent technology platform of the HBOT City Tech Series." },
-      models: { title: "Hyperbaric Oxygen Chamber Models | HBOT Chamber Tech", desc: "Compare six hyperbaric oxygen chamber models for personal, clinic, wellness and hospital settings—from 1-person to multiplace configurations." },
+      models: { title: "Commercial HBOT Chamber Models | 1.3–6.0 ATA", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano and Geneva. Wellness 1.3–1.5 ATA; professional and clinical chambers up to 6.0 ATA." },
       soloLounge: { title: "Oslo | 1-Person Lying Hyperbaric Chamber", desc: "A 1-person lying hyperbaric oxygen chamber with a medical orthopedic bed, 1.3–1.5 ATA operating range and CitySilent™ design." },
-      solo: { title: "Dubai | 1-Person Seated Hyperbaric Chamber", desc: "A compact 1-person seated hyperbaric oxygen chamber for home, clinic and wellness settings; 1.3–1.5 ATA and touchscreen control." },
+      solo: { title: "Hyperbaric Chamber UAE and Dubai | HBOT Dubai Model", desc: "Dubai is a 1-person seated HBOT chamber at 1.3–1.5 ATA for clinics and wellness. Ready units reach the Gulf in at most 10 days." },
       duo: { title: "Tokyo | 2-Person Hyperbaric Oxygen Chamber", desc: "A 2-person seated hyperbaric oxygen chamber with a panoramic window, 1.3–1.5 ATA operating range and dual control system." },
       duoPlus: { title: "Tokyo Plus | 2–4 Person Hyperbaric Chamber", desc: "A 2–4 person hyperbaric oxygen chamber for clinic, hospital and wellness projects, configurable for 2.0–3.0 ATA operation." },
       quadCube: { title: "Milano | 4-Person Hyperbaric Oxygen Chamber", desc: "A 4-person hyperbaric oxygen chamber with a spacious cube layout, 2.0–6.0 ATA operating range and independent controls." },
       nexus: { title: "Geneva | Multiplace Hyperbaric Chamber for Hospitals", desc: "A hospital-grade, 6+ person multiplace hyperbaric oxygen chamber with 3.0–6.0 ATA configuration and modular expansion readiness." },
-      hbotInfo: { title: "What Is HBOT? | HBOT Chamber Tech", desc: "What hyperbaric oxygen therapy (HBOT) is, where it is used, and why people choose it." },
+      hbotInfo: { title: "HBOT | Hyperbaric Oxygen Chambers for Clinics and Wellness", desc: "What HBOT is, and which hyperbaric oxygen chambers fit clinics, hotels and wellness: capacity, 1.3–6.0 ATA, masks and training." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Recent research, news and developments on hyperbaric oxygen sessions." },
       configurator: {
         title: "Configurator | HBOT Chamber Tech", desc: "Configure your own HBOT City Tech chamber: choose a model, pressure level and add-ons to get an instant price estimate." },
@@ -1548,7 +1548,7 @@ const TRANSLATIONS = {
       ]
     },
     hbotInfo: {
-      header: { eyebrow: "INFORMATION CENTER", title: "What Is HBOT?", subtitle: "What you need to know about a hyperbaric oxygen session." },
+      header: { eyebrow: "INFORMATION CENTER", title: "HBOT: Hyperbaric Oxygen Chambers", subtitle: "Hyperbaric oxygen chambers for clinics, hotels, wellness centers and private use." },
       whatIsHboc: { title: "What Is a Hyperbaric Oxygen Chamber (HBOC)?", text: "Hyperbaric Oxygen Chambers are specially designed, pressurized cabins that allow individuals to breathe high-concentration oxygen at higher-than-normal atmospheric pressure. These chambers are used for hyperbaric oxygen therapy (HBOT). The Wellness series is not offered as a medical device, and no result is promised." },
       whyNeeded: { title: "What Is an HBOC Needed For?", text: "HBOC chambers provide a controlled, pressurized environment where users breathe oxygen at 93–95% concentration. The Wellness series is not offered as a medical device, and no result is promised. These chambers serve medical facilities, wellness centers, sports clinics, and private users worldwide." },
       whatIsHbot: {
@@ -2207,16 +2207,16 @@ const TRANSLATIONS = {
   ru: {
     dir: "ltr",
     meta: {
-      home: { title: "HBOT Chamber Tech | Гипербарические кислородные камеры серии HBOT City Tech", desc: "Гипербарические кислородные камеры с IoT-подключением и поддержкой ИИ. Дышите на вершине с серией HBOT City Tech." },
+      home: { title: "HBOT | Гипербарические камеры для клиник и отелей", desc: "Коммерческие системы HBOT для клиник, спа отелей и wellness-центров. Шесть моделей, давление 1,3–6,0 ATA." },
       technology: { title: "Технологии | HBOT Chamber Tech", desc: "CityConnect, CityOS, CityAI, CitySync и CityGuard — подключённая интеллектуальная технологическая платформа серии HBOT City Tech." },
-      models: { title: "Модели | HBOT Chamber Tech", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano и Geneva — шесть моделей гипербарических кислородных камер." },
+      models: { title: "Коммерческие модели HBOT | 1,3–6,0 ATA", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano и Geneva. Wellness 1,3–1,5 ATA; профессиональные и клинические камеры до 6,0 ATA." },
       soloLounge: { title: "Oslo | HBOT Chamber Tech", desc: "Одноместная гипербарическая кислородная камера для сеансов в положении лёжа." },
-      solo: { title: "Dubai | HBOT Chamber Tech", desc: "Компактная, полностью укомплектованная камера для индивидуального использования." },
+      solo: { title: "Гипербарическая камера ОАЭ и Дубай | Модель HBOT Dubai", desc: "Dubai — одноместная сидячая камера HBOT, 1,3–1,5 ATA, для клиник и wellness. Готовые единицы в Залив — не более 10 дней." },
       duo: { title: "Tokyo | HBOT Chamber Tech", desc: "Двухместная камера для совместных сеансов гипербарической оксигенации." },
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Гипербарическая камера повышенного давления на 2-4 человека для учреждений." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Четырёхместная гипербарическая кислородная камера с просторным кубическим дизайном." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Гипербарическая камера госпитального класса большой вместимости на 6 и более человек." },
-      hbotInfo: { title: "Что такое ГБО? | HBOT Chamber Tech", desc: "Что такое гипербарическая оксигенотерапия (ГБО), для чего она применяется и при каких состояниях." },
+      hbotInfo: { title: "HBOT | Гипербарические кислородные камеры для клиник", desc: "Что такое HBOT и какие камеры подходят клиникам, отелям и wellness: вместимость, 1,3–6,0 ATA, маски и обучение." },
       blog: { title: "Блог | HBOT Chamber Tech", desc: "Актуальные исследования, новости и разработки в области гипербарической оксигенации." },
       configurator: {
         title: "Конфигуратор | HBOT Chamber Tech", desc: "Настройте собственную камеру HBOT City Tech: выберите модель, уровень давления и опции, чтобы мгновенно получить оценку стоимости." },
@@ -2635,7 +2635,7 @@ const TRANSLATIONS = {
       ]
     },
     hbotInfo: {
-      header: { eyebrow: "ИНФОРМАЦИОННЫЙ ЦЕНТР", title: "Что такое ГБО?", subtitle: "Что нужно знать о гипербарической оксигенации." },
+      header: { eyebrow: "ИНФОРМАЦИОННЫЙ ЦЕНТР", title: "HBOT: гипербарические кислородные камеры", subtitle: "Гипербарические кислородные камеры для клиник, отелей, wellness-центров и частного использования." },
       whatIsHboc: { title: "Что такое гипербарическая кислородная камера (ГБК)?", text: "Гипербарические кислородные камеры — это специально спроектированные герметичные кабины, позволяющие людям дышать кислородом высокой концентрации при давлении выше нормального атмосферного. Эти камеры используются для гипербарической оксигенотерапии (ГБО). Серия Wellness не предлагается как медицинское изделие, и никакой результат не обещается." },
       whyNeeded: { title: "Для чего нужна ГБК?", text: "Камеры ГБК создают контролируемую среду под давлением, в которой пользователи дышат кислородом концентрации 93–95%, Серия Wellness не предлагается как медицинское изделие, и никакой результат не обещается. Эти камеры используются в медицинских учреждениях, wellness-центрах, спортивных клиниках и частными пользователями по всему миру." },
       whatIsHbot: {
@@ -3294,16 +3294,16 @@ const TRANSLATIONS = {
   ar: {
     dir: "rtl",
     meta: {
-      home: { title: "HBOT Chamber Tech | غرف الأكسجين عالي الضغط من سلسلة HBOT City Tech", desc: "غرف أكسجين عالي الضغط متصلة بإنترنت الأشياء ومدعومة بالذكاء الاصطناعي. تنفّس في القمة مع سلسلة HBOT City Tech." },
+      home: { title: "HBOT | غرف الأكسجين عالي الضغط للعيادات والفنادق", desc: "أنظمة HBOT التجارية للعيادات وسبا الفنادق ومراكز العافية. ستة موديلات، من 1.3 إلى 6.0 ATA." },
       technology: { title: "التقنية | HBOT Chamber Tech", desc: "CityConnect و CityOS و CityAI و CitySync و CityGuard — منصة التقنية الذكية والمتصلة لسلسلة HBOT City Tech." },
-      models: { title: "الموديلات | HBOT Chamber Tech", desc: "Oslo و Dubai و Tokyo و Tokyo Plus و Milano و Geneva — ستة موديلات لغرف الأكسجين عالي الضغط." },
+      models: { title: "موديلات HBOT التجارية | 1.3–6.0 ATA", desc: "Oslo وDubai وTokyo وTokyo Plus وMilano وGeneva. فئة العافية 1.3–1.5 ATA، والفئة المهنية والسريرية حتى 6.0 ATA." },
       soloLounge: { title: "Oslo | HBOT Chamber Tech", desc: "غرفة أكسجين عالي الضغط لشخص واحد مصممة للجلسة في وضعية الاستلقاء." },
-      solo: { title: "Dubai | HBOT Chamber Tech", desc: "غرفة مدمجة وكاملة التجهيز للاستخدام الفردي." },
+      solo: { title: "غرفة الضغط العالي للإمارات ودبي | موديل HBOT Dubai", desc: "دبي غرفة HBOT لشخص واحد بوضعية الجلوس، 1.3–1.5 ATA، للعيادات والعافية. تصل الوحدات الجاهزة إلى الخليج خلال 10 أيام كحد أقصى." },
       duo: { title: "Tokyo | HBOT Chamber Tech", desc: "غرفة أكسجين عالي الضغط للجلسات المشتركة لشخصين." },
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "غرفة أكسجين عالي الضغط لـ 2-4 أشخاص للاستخدام المؤسسي." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "غرفة أكسجين عالي الضغط لأربعة أشخاص بتصميم مكعّب واسع الداخل." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "غرفة أكسجين عالي الضغط بمستوى المستشفيات وسعة كبيرة لستة أشخاص أو أكثر." },
-      hbotInfo: { title: "ما هي جلسات الأكسجين عالي الضغط؟ | HBOT Chamber Tech", desc: "ما هو العلاج بالأكسجين عالي الضغط (HBOT)، ولماذا يُستخدم، وفي أي الحالات يُطبَّق." },
+      hbotInfo: { title: "HBOT | غرف الأكسجين عالي الضغط للعيادات والعافية", desc: "ما هو HBOT، وأي الغرف تناسب العيادات والفنادق ومراكز العافية: السعة، 1.3–6.0 ATA، الأقنعة والتركيب." },
       blog: { title: "المدونة | HBOT Chamber Tech", desc: "أحدث الأبحاث والأخبار والتطورات في مجال جلسات الأكسجين عالي الضغط." },
       configurator: {
         title: "أداة التكوين | HBOT Chamber Tech", desc: "صمّم غرفة HBOT City Tech الخاصة بك: اختر الموديل ومستوى الضغط والإضافات للحصول على تقدير فوري للسعر." },
@@ -3711,7 +3711,7 @@ const TRANSLATIONS = {
       ]
     },
     hbotInfo: {
-      header: { eyebrow: "مركز المعلومات", title: "ما هي جلسات الأكسجين عالي الضغط؟", subtitle: "ما تحتاج إلى معرفته عن جلسات الأكسجين عالي الضغط." },
+      header: { eyebrow: "مركز المعلومات", title: "HBOT: غرف الأكسجين عالي الضغط", subtitle: "غرف أكسجين عالي الضغط للعيادات والفنادق ومراكز العافية والاستخدام الخاص." },
       whatIsHboc: { title: "ما هي غرفة الأكسجين عالي الضغط (HBOC)؟", text: "غرف الأكسجين عالي الضغط هي كبائن مضغوطة مصممة خصيصاً تتيح للأفراد استنشاق أكسجين عالي التركيز بضغط أعلى من الضغط الجوي الطبيعي. تُستخدم هذه الغرف للعلاج بالأكسجين عالي الضغط (HBOT). سلسلة العافية لا تُقدَّم كجهاز طبي، ولا يُوعد بأي نتيجة." },
       whyNeeded: { title: "لماذا تُستخدم غرفة HBOC؟", text: "توفر غرف HBOC بيئة مضغوطة ومتحكم بها يستنشق فيها المستخدمون أكسجيناً بتركيز 93–95%، سلسلة العافية لا تُقدَّم كجهاز طبي، ولا يُوعد بأي نتيجة. تخدم هذه الغرف المرافق الطبية ومراكز العافية والعيادات الرياضية والمستخدمين الأفراد حول العالم." },
       whatIsHbot: {
@@ -4369,16 +4369,16 @@ const TRANSLATIONS = {
   es: {
     dir: "ltr",
     meta: {
-      home: { title: "HBOT Chamber Tech | Cámaras Hiperbáricas de Oxígeno HBOT City Tech Series", desc: "Cámaras hiperbáricas de oxígeno conectadas por IoT e impulsadas por IA. Respira en la cumbre con la HBOT City Tech Series." },
+      home: { title: "HBOT | Cámaras de oxígeno hiperbárico para clínicas y hoteles", desc: "Sistemas HBOT comerciales para clínicas, spas de hotel y centros wellness. Seis modelos, de 1,3 a 6,0 ATA." },
       technology: { title: "Tecnología | HBOT Chamber Tech", desc: "CityConnect, CityOS, CityAI, CitySync y CityGuard — la plataforma tecnológica conectada e inteligente de la HBOT City Tech Series." },
-      models: { title: "Modelos | HBOT Chamber Tech", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano y Geneva — seis modelos de cámaras hiperbáricas de oxígeno." },
+      models: { title: "Modelos comerciales HBOT | 1,3–6,0 ATA", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano y Geneva. Wellness 1,3–1,5 ATA; cámaras profesionales y clínicas hasta 6,0 ATA." },
       soloLounge: { title: "Oslo | HBOT Chamber Tech", desc: "Una cámara hiperbárica de oxígeno individual diseñada para sesiones en posición tumbada." },
-      solo: { title: "Dubai | HBOT Chamber Tech", desc: "Una cámara hiperbárica de oxígeno compacta y totalmente equipada para uso individual." },
+      solo: { title: "Cámara hiperbárica EAU y Dubái | Modelo HBOT Dubai", desc: "Dubai es una cámara HBOT de 1 persona sentada, 1,3–1,5 ATA, para clínicas y wellness. Al Golfo, en 10 días como máximo." },
       duo: { title: "Tokyo | HBOT Chamber Tech", desc: "Una cámara de oxígeno hiperbárico compartida para dos personas." },
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Una cámara hiperbárica de alta presión para 2-4 personas, para uso institucional." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Una cámara hiperbárica de oxígeno espaciosa para cuatro personas, de diseño cúbico." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Una cámara hiperbárica de oxígeno de nivel hospitalario y gran capacidad para seis o más personas." },
-      hbotInfo: { title: "¿Qué es la HBOT? | HBOT Chamber Tech", desc: "Qué es la oxigenoterapia hiperbárica (HBOT), para qué se utiliza y en qué afecciones se aplica." },
+      hbotInfo: { title: "HBOT | Cámaras de oxígeno hiperbárico para clínicas y wellness", desc: "Qué es HBOT y qué cámaras encajan en clínicas, hoteles y wellness: capacidad, 1,3–6,0 ATA, mascarillas y formación." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Investigaciones, noticias y novedades recientes sobre las sesiones de oxígeno hiperbárico." },
       configurator: {
         title: "Configurador | HBOT Chamber Tech", desc: "Configura tu propia cámara HBOT City Tech: elige un modelo, nivel de presión y complementos para obtener una estimación de precio instantánea." },
@@ -4797,7 +4797,7 @@ const TRANSLATIONS = {
       ]
     },
     hbotInfo: {
-      header: { eyebrow: "CENTRO DE INFORMACIÓN", title: "¿Qué es la HBOT?", subtitle: "Lo que necesitas saber sobre las sesiones de oxígeno hiperbárico." },
+      header: { eyebrow: "CENTRO DE INFORMACIÓN", title: "HBOT: cámaras de oxígeno hiperbárico", subtitle: "Cámaras de oxígeno hiperbárico para clínicas, hoteles, centros wellness y uso privado." },
       whatIsHboc: { title: "¿Qué es una Cámara Hiperbárica de Oxígeno (HBOC)?", text: "Las Cámaras Hiperbáricas de Oxígeno son cabinas presurizadas especialmente diseñadas que permiten a las personas respirar oxígeno de alta concentración a una presión atmosférica superior a la normal. Estas cabinas se utilizan para la oxigenoterapia hiperbárica (HBOT). La serie Wellness no se ofrece como producto sanitario y no se promete ningún resultado." },
       whyNeeded: { title: "¿Para qué se Necesita una HBOC?", text: "Las cámaras HBOC ofrecen un entorno controlado y presurizado en el que los usuarios respiran oxígeno con una concentración del 93–95%, La serie Wellness no se ofrece como producto sanitario y no se promete ningún resultado. Estas cámaras dan servicio a centros médicos, centros de bienestar, clínicas deportivas y usuarios particulares en todo el mundo." },
       whatIsHbot: {
@@ -5455,16 +5455,16 @@ const TRANSLATIONS = {
   pt: {
     dir: "ltr",
     meta: {
-      home: { title: "HBOT Chamber Tech | Câmaras de Oxigênio Hiperbárico Série HBOT City Tech", desc: "Câmaras de oxigênio hiperbárico conectadas por IoT e com tecnologia de IA. Respire no topo com a Série HBOT City Tech." },
+      home: { title: "HBOT | Câmaras de oxigênio hiperbárico para clínicas e hotéis", desc: "Sistemas HBOT comerciais para clínicas, spas de hotel e centros de bem-estar. Seis modelos, de 1,3 a 6,0 ATA." },
       technology: { title: "Tecnologia | HBOT Chamber Tech", desc: "CityConnect, CityOS, CityAI, CitySync e CityGuard — a plataforma tecnológica conectada e inteligente da Série HBOT City Tech." },
-      models: { title: "Modelos | HBOT Chamber Tech", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano e Geneva — seis modelos de câmaras de oxigênio hiperbárico." },
+      models: { title: "Modelos comerciais HBOT | 1,3–6,0 ATA", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano e Geneva. Bem-estar 1,3–1,5 ATA; câmaras profissionais e clínicas até 6,0 ATA." },
       soloLounge: { title: "Oslo | HBOT Chamber Tech", desc: "Uma câmara de oxigênio hiperbárico individual projetada para sessões na posição deitada." },
-      solo: { title: "Dubai | HBOT Chamber Tech", desc: "Uma câmara de oxigênio hiperbárico compacta e totalmente equipada para uso individual." },
+      solo: { title: "Câmara hiperbárica EAU e Dubai | Modelo HBOT Dubai", desc: "Dubai é uma câmara HBOT de 1 pessoa sentada, 1,3–1,5 ATA, para clínicas e bem-estar. Ao Golfo, em no máximo 10 dias." },
       duo: { title: "Tokyo | HBOT Chamber Tech", desc: "Uma câmara de oxigénio hiperbárico compartilhada para duas pessoas." },
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Uma câmara hiperbárica de alta pressão para 2-4 pessoas, para uso institucional." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Uma câmara de oxigênio hiperbárico espaçosa em design cubo para quatro pessoas." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Uma câmara de oxigênio hiperbárico de grande capacidade e nível hospitalar para seis ou mais pessoas." },
-      hbotInfo: { title: "O Que É a OHB? | HBOT Chamber Tech", desc: "O que é a oxigenoterapia hiperbárica (OHB), para que serve e em quais condições é aplicada." },
+      hbotInfo: { title: "HBOT | Câmaras de oxigênio hiperbárico para clínicas e bem-estar", desc: "O que é HBOT e quais câmaras servem clínicas, hotéis e bem-estar: capacidade, 1,3–6,0 ATA, máscaras e formação." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Pesquisas, notícias e novidades recentes sobre as sessões de oxigénio hiperbárico." },
       configurator: {
         title: "Configurador | HBOT Chamber Tech", desc: "Configure sua própria câmara HBOT City Tech: escolha um modelo, nível de pressão e opcionais para obter uma estimativa de preço instantânea." },
@@ -5883,7 +5883,7 @@ const TRANSLATIONS = {
       ]
     },
     hbotInfo: {
-      header: { eyebrow: "CENTRAL DE INFORMAÇÕES", title: "O Que É a OHB?", subtitle: "O que você precisa saber sobre as sessões de oxigénio hiperbárico." },
+      header: { eyebrow: "CENTRAL DE INFORMAÇÕES", title: "HBOT: câmaras de oxigênio hiperbárico", subtitle: "Câmaras de oxigênio hiperbárico para clínicas, hotéis, centros de bem-estar e uso particular." },
       whatIsHboc: { title: "O Que É Uma Câmara de Oxigênio Hiperbárico (COH)?", text: "As Câmaras de Oxigênio Hiperbárico são cabines pressurizadas, especialmente projetadas, que permitem que as pessoas respirem oxigénio de alta concentração sob pressão atmosférica mais alta que a normal. Estas cabines são usadas para a oxigenoterapia hiperbárica (OHB). A série Wellness não é apresentada como dispositivo médico e nenhum resultado é prometido." },
       whyNeeded: { title: "Para Que Serve uma COH?", text: "As câmaras COH oferecem um ambiente controlado e pressurizado onde os utilizadores respiram oxigénio com concentração de 93–95%, A série Wellness não é apresentada como dispositivo médico e nenhum resultado é prometido. Essas câmaras atendem instituições médicas, centros de bem-estar, clínicas esportivas e usuários particulares em todo o mundo." },
       whatIsHbot: {
@@ -6541,16 +6541,16 @@ const TRANSLATIONS = {
   de: {
     dir: "ltr",
     meta: {
-      home: { title: "HBOT Chamber Tech | HBOT City Tech Series Hyperbare Sauerstoffkammern", desc: "IoT-vernetzte, KI-gestützte hyperbare Sauerstoffkammern. Atmen Sie auf dem Gipfel mit der HBOT City Tech Series." },
+      home: { title: "HBOT | Hyperbare Sauerstoffkammern für Kliniken und Hotels", desc: "Kommerzielle HBOT-Systeme für Kliniken, Hotel-Spas und Wellnesszentren. Sechs Modelle, 1,3–6,0 ATA." },
       technology: { title: "Technologie | HBOT Chamber Tech", desc: "CityConnect, CityOS, CityAI, CitySync und CityGuard — die vernetzte, intelligente Technologieplattform der HBOT City Tech Series." },
-      models: { title: "Modelle | HBOT Chamber Tech", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano und Geneva — sechs Modelle hyperbarer Sauerstoffkammern." },
+      models: { title: "Kommerzielle HBOT-Modelle | 1,3–6,0 ATA", desc: "Oslo, Dubai, Tokyo, Tokyo Plus, Milano und Geneva. Wellness 1,3–1,5 ATA; professionelle und klinische Kammern bis 6,0 ATA." },
       soloLounge: { title: "Oslo | HBOT Chamber Tech", desc: "Eine hyperbare Sauerstoffkammer für eine Person, konzipiert für die Sitzung in liegender Position." },
-      solo: { title: "Dubai | HBOT Chamber Tech", desc: "Eine kompakte, voll ausgestattete hyperbare Sauerstoffkammer für die individuelle Nutzung." },
+      solo: { title: "Hyperbare Kammer VAE und Dubai | HBOT-Modell Dubai", desc: "Dubai ist eine 1-Personen-Sitzkammer, 1,3–1,5 ATA, für Kliniken und Wellness. Fertige Einheiten erreichen den Golf in höchstens 10 Tagen." },
       duo: { title: "Tokyo | HBOT Chamber Tech", desc: "Eine gemeinsam genutzte hyperbare Sauerstoffkammer für zwei Personen." },
       duoPlus: { title: "Tokyo Plus | HBOT Chamber Tech", desc: "Eine druckstarke Kammer für 2-4 Personen für den institutionellen Einsatz." },
       quadCube: { title: "Milano | HBOT Chamber Tech", desc: "Eine geräumige hyperbare Sauerstoffkammer im Cube-Design für vier Personen." },
       nexus: { title: "Geneva | HBOT Chamber Tech", desc: "Eine hyperbare Sauerstoffkammer in Krankenhausqualität mit großer Kapazität für sechs oder mehr Personen." },
-      hbotInfo: { title: "Was ist HBOT? | HBOT Chamber Tech", desc: "Was ist die hyperbare Sauerstofftherapie (HBOT), wofür wird sie eingesetzt und bei welchen Indikationen kommt sie zur Anwendung." },
+      hbotInfo: { title: "HBOT | Hyperbare Sauerstoffkammern für Kliniken und Wellness", desc: "Was HBOT ist und welche Kammern zu Kliniken, Hotels und Wellness passen: Kapazität, 1,3–6,0 ATA, Masken und Schulung." },
       blog: { title: "Blog | HBOT Chamber Tech", desc: "Aktuelle Forschung, Neuigkeiten und Entwicklungen rund um die hyperbare Sauerstoffanwendung." },
       configurator: {
         title: "Konfigurator | HBOT Chamber Tech", desc: "Konfigurieren Sie Ihre eigene HBOT City Tech-Kammer: Wählen Sie Modell, Druckstufe und Zusatzausstattung für eine sofortige Preisschätzung." },
@@ -6969,7 +6969,7 @@ const TRANSLATIONS = {
       ]
     },
     hbotInfo: {
-      header: { eyebrow: "INFORMATIONSZENTRUM", title: "Was ist HBOT?", subtitle: "Was Sie über die hyperbare Sauerstoffanwendung wissen sollten." },
+      header: { eyebrow: "INFORMATIONSZENTRUM", title: "HBOT: Hyperbare Sauerstoffkammern", subtitle: "Hyperbare Sauerstoffkammern für Kliniken, Hotels, Wellnesszentren und den privaten Gebrauch." },
       whatIsHboc: { title: "Was ist eine hyperbare Sauerstoffkammer (HBOC)?", text: "Hyperbare Sauerstoffkammern sind speziell konzipierte, druckbeaufschlagte Kabinen, in denen Personen hochkonzentrierten Sauerstoff bei höherem als normalem atmosphärischem Druck einatmen können. Diese Kammern werden für die hyperbare Sauerstofftherapie (HBOT) genutzt. Die Wellness-Serie wird nicht als Medizinprodukt angeboten, und es wird kein Ergebnis versprochen." },
       whyNeeded: { title: "Wofür wird eine HBOC benötigt?", text: "HBOC-Kammern bieten eine kontrollierte, druckbeaufschlagte Umgebung, in der Nutzer Sauerstoff mit 93–95 % Konzentration einatmen, Die Wellness-Serie wird nicht als Medizinprodukt angeboten, und es wird kein Ergebnis versprochen. Diese Kammern kommen weltweit in medizinischen Einrichtungen, Wellnesszentren, Sportkliniken und bei privaten Nutzern zum Einsatz." },
       whatIsHbot: {
@@ -7643,10 +7643,10 @@ const TRANSLATIONS = {
     "modelPage.price_note": "Fiyat tahmini bağlayıcı değildir; kesin teklif proje kapsamına göre netleşir.",
     "trustSafety.cta": "Model Dosyasını ve Teknik Uygunluk Paketini İste",
     "contact.meeting_request": "Ücretsiz 15 dakikalık uygunluk görüşmesi talep ediyorum.",
-    "meta.home.title": "HBOT Chamber Tech | Hiperbarik Oksijen Kabinleri - City Tech Serisi",
-    "meta.home.desc": "2007’ye uzanan ekip mühendislik deneyimiyle geliştirilen bağlantılı HBOT kabinleri. Altı model, CityOS ve uzaktan izleme. Konfigüratörü deneyin.",
-    "meta.models.title": "HBOT City Tech Modelleri | Oslo, Dubai, Tokyo, Tokyo Plus, Milano, Geneva",
-    "meta.models.desc": "Tek kişilikten hastane ölçekli kabinlere kadar altı model. Model bazlı basınç aralıklarını, fiyatları ve teknik detayları karşılaştırın.",
+    "meta.home.title": "HBOT | Hiperbarik Oksijen Odaları | Klinik ve Otel",
+    "meta.home.desc": "Klinik, otel spa ve wellness için ticari HBOT sistemleri. Altı model, 1,3–6,0 ATA. Kurulum ve eğitim teklifte.",
+    "meta.models.title": "Ticari HBOT Modelleri | 1,3–6,0 ATA",
+    "meta.models.desc": "Oslo, Dubai, Tokyo, Tokyo Plus, Milano ve Geneva. Wellness 1,3–1,5 ATA; profesyonel ve klinik sınıf 6,0 ATA seviyesine kadar.",
     "meta.technology.title": "CityConnect, CityOS, CityAI | HBOT Chamber Tech Teknoloji",
     "meta.contact.title": "İletişim ve Teklif | HBOT Chamber Tech",
     "meta.contact.desc": "15 dakikalık ücretsiz uygunluk görüşmesi talep edin. Model, basınç ve kurulum ihtiyacınıza göre proje kapsamını birlikte netleştirelim."
